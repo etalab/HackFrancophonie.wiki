@@ -1,1 +1,1 @@
-Jeux de données Côte d'ivoire
+[Jeux de données Côte d'Ivoire](https://github.com/etalab/HackFrancophonie/wiki/Liste-des-pays)
