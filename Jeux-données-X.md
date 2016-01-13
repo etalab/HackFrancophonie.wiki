@@ -1,19 +1,19 @@
 
-**Description ** :
+**Description** :
 
 **Lien du téléchargement ** : 
 
 **Producteur** : Organisation, Pays 
 
-**Licence ** : 
+**Licence** : 
 
-**Format ** : 
+**Format** : 
 
-**Durée ** :
+**Durée** :
 
-**Fréquence ** : 
+**Fréquence** : 
 
-**Granularité ** :
+**Granularité** :
 
 **Couverture spatiale** : 
 
