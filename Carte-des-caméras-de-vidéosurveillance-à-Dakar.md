@@ -1,4 +1,5 @@
 *Description* : Ce dataset a pour but de geolocaliser les caméras de vidéosurveillance de la ville de Dakar
+
 Lien du téléchargement : https://raw.githubusercontent.com/senegalouvert/Videosurveillance-Dakar/master//data/cameras.geojson 
 Producteur : Open Knowledge Sénégal, Sénégal
 Licence : CC0 1.0 Universal
