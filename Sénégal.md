@@ -1,4 +1,25 @@
 [21 jeux de données sur Sénégal Ouvert](http://senegalouvert.org/data)
+* https://github.com/senegalouvert/Videosurveillance-Dakar
+* https://github.com/senegalouvert/Population-Senegal
+* https://github.com/senegalouvert/Decoupage-Administratif
+* https://github.com/senegalouvert/bce-data
+* https://github.com/senegalouvert/Observatoires-Internet
+* https://github.com/senegalouvert/Marches_Publics
+* https://github.com/senegalouvert/Indice_National_Prix_Consommation
+* https://github.com/senegalouvert/population-senegal-recensee
+* https://github.com/senegalouvert/Education
+* https://github.com/senegalouvert/depute-as-nat-sn
+* https://github.com/senegalouvert/arachides-avec-la-coquille
+* https://github.com/senegalouvert/carbureacteurs
+* https://github.com/senegalouvert/commerce-des-marchandises-Cereales
+* https://github.com/senegalouvert/commerce-des-marchandises-et-ouvrages-en-etain
+* https://github.com/senegalouvert/commerce-des-marchandises-coton
+* https://github.com/senegalouvert/commerce-des-marchandises-animaux-vivants
+* https://github.com/senegalouvert/Deces-dus-au-SIDA
+* https://github.com/senegalouvert/electricite-total
+* https://github.com/senegalouvert/elevage-primaire
+* https://github.com/senegalouvert/elevage-transforme
+* https://github.com/senegalouvert/Enseignement-primaire-CITE-1-inscription-4e-annee
 
 [Données de l'Agence nationale de la statistique et de la démographie](http://www.ansd.sn/)
 
