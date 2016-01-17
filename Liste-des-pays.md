@@ -6,7 +6,7 @@
 
 [Ile Maurice](https://github.com/etalab/HackFrancophonie/wiki/Ile-Maurice)
 
-Mali 
+[Mali](https://github.com/etalab/HackFrancophonie/wiki/Mali) 
 
 [Sénégal](https://github.com/etalab/HackFrancophonie/wiki/S%C3%A9n%C3%A9gal)
 
