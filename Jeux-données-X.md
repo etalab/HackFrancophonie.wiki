@@ -1,9 +1,3 @@
-
-Description: Ce jeu de données géolocalise les caméras de vidéosurveillance de la ville de Dakar
-
-Lien du téléchargement : https://raw.githubusercontent.com/senegalouvert/Videosurveillance-Dakar/master//data/cameras.geojson
-
-*** Code Mardown ***
 *********************
 
 | Header 1      |     2 header    |  
@@ -14,6 +8,10 @@ Lien du téléchargement : https://raw.githubusercontent.com/senegalouvert/Video
 
 
 
+
+Description: Ce jeu de données géolocalise les caméras de vidéosurveillance de la ville de Dakar
+
+Lien du téléchargement : https://raw.githubusercontent.com/senegalouvert/Videosurveillance-Dakar/master//data/cameras.geojson
 
 Producteur : Open Knowledge Sénégal, Sénégal
 
