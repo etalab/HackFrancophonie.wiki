@@ -2,7 +2,7 @@
 
 [Côte d'Ivoire](https://github.com/etalab/HackFrancophonie/wiki/Cote-d%27Ivoire)
 
-Haïti
+[Haïti](https://github.com/etalab/HackFrancophonie/wiki/Ha%C3%AFti)
 
 Ile Maurice 
 
