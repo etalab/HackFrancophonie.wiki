@@ -1,4 +1,4 @@
-[21 jeux de données sur Sénégal Ouvert](http://senegalouvert.org/data)
+[21 jeux de données disponibles sur Sénégalouvert.org](http://senegalouvert.org/data)
 * [Géolocalisation des caméras de vidéosurveillance à Dakar](https://github.com/etalab/HackFrancophonie/wiki/G%C3%A9olocalisation-des-cam%C3%A9ras-de-vid%C3%A9osurveillance-%C3%A0-Dakar)
 * https://github.com/senegalouvert/Population-Senegal
 * https://github.com/senegalouvert/Decoupage-Administratif
