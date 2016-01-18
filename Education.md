@@ -1,2 +1,2 @@
-* [Education au Sénégal 1960-2011](https://github.com/etalab/HackFrancophonie/wiki/Education-au-S%C3%A9n%C3%A9gal)
+* [Statistiques sur l'éducation au Sénégal 1960-2011](https://github.com/etalab/HackFrancophonie/wiki/Education-au-S%C3%A9n%C3%A9gal)
 * [Listes des écoles au Mali](https://github.com/etalab/HackFrancophonie/wiki/Liste-des-%C3%A9coles-du-Mali)
