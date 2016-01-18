@@ -1,3 +1,5 @@
+[[Accueil]]
+
 [Données classées par pays](https://github.com/etalab/HackFrancophonie/wiki/Liste-des-pays)
 * [Burkina Faso](https://github.com/etalab/HackFrancophonie/wiki/Burkina-Faso)
 * [Côte d'Ivoire](https://github.com/etalab/HackFrancophonie/wiki/Cote-d%27Ivoire)
