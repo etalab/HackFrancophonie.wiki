@@ -7,7 +7,6 @@
 * [Attribution de marchés publics au Sénégal 2010-2013](https://github.com/etalab/HackFrancophonie/wiki/Attribution-de-march%C3%A9s-publics-au-S%C3%A9n%C3%A9gal-2010-2013)
 * [Indice national des prix à la consommation au Sénégal 2009-2014](https://github.com/etalab/HackFrancophonie/wiki/Indice-national-des-prix-%C3%A0-la-consommation-au-S%C3%A9n%C3%A9gal-2009-2014)
 * [Recensement de la population du Sénégal (1976, 1988, 2002, 2013)](https://github.com/etalab/HackFrancophonie/wiki/Recensement-de-la-population-du-S%C3%A9n%C3%A9gal-%281976,-1988,-2002,-2013%29)
-* [Statistiques sur l'éducation au Sénégal 1960-2011](https://github.com/etalab/HackFrancophonie/wiki/Education-au-S%C3%A9n%C3%A9gal)
 * [Liste des députés de la XIIème Législature du Sénégal 2012-2017](https://github.com/etalab/HackFrancophonie/wiki/Liste-des-D%C3%A9put%C3%A9s-de-la-XII%C3%A8me-L%C3%A9gislature-du-S%C3%A9n%C3%A9gal-2012-2017)
 * https://github.com/senegalouvert/arachides-avec-la-coquille
 * https://github.com/senegalouvert/carbureacteurs
@@ -28,6 +27,7 @@
 [Données géomatiques](http://www.georep.gouv.sn:8080/geoportal/catalog/search/browse/browse.page)
 
 [Données Banque Mondiale](http://data.worldbank.org/country/senegal)
+* [Statistiques sur l'éducation au Sénégal 1960-2011](https://github.com/etalab/HackFrancophonie/wiki/Education-au-S%C3%A9n%C3%A9gal)
 
 [Open Street Map Sénégal](http://wiki.openstreetmap.org/wiki/WikiProject_Senegal) 
 * [Carte communautaire OpenStreetMap Sénégal](http://wiki.openstreetmap.org/wiki/WikiProject_Senegal)
