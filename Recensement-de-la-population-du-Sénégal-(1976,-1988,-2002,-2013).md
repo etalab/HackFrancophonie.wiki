@@ -11,4 +11,4 @@
 | Couverture spatiale | Zone urbaine / Zone rurale, [[Sénégal]] |
 | Variables | Année, Homme, Femme, Urbaine, Rurale, Total |
 | Réutilisation | N.C. |
-| Thème | [[Socité]] |
+| Thème | [[Société]] |
