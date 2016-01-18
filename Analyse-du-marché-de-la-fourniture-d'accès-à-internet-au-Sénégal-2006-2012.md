@@ -8,7 +8,7 @@
 | Durée | 2006-2012 |
 | Fréquence | trimestielle |
 | Granularité | Entreprise |
-| Couverture spatiale | Pays, Sénégal |
+| Couverture spatiale | Pays, [[Sénégal]] |
 | Variables | Années , Parc total, Croissance nette trimestrielle, Croissance en %, Taux de pénétration, RTC, RTC Croissance nette trimestrielle , RTC Croissance en %, RTC en % du parc, ADSL, ADSL Croissance nette trimestrielle, ADSL Croissance en %, ADSL en % du parc total, LL, LL Croissance nette trimestrielle, LL Croissance en %, 3G, 3G Croissance nette trimestrielle, 3G Croissance en %, 3G En % du parc, Sonatel, Expresso, Sonatel bas débit, Expresso bas débit, Sonatel ADSL, Expresso ADSL, Sonatel 3G, Expresso 3G |
 | Réutilisation | N.C. |
-| Thème | Economie |
+| Thème | [[Economie]] |
