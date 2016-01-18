@@ -1,1 +1,1 @@
-* [Liste des entreprises au Sénégal](https://github.com/etalab/HackFrancophonie/wiki/_new)
+* [Liste des entreprises au Sénégal](https://github.com/etalab/HackFrancophonie/wiki/Liste-des-entreprises-au-S%C3%A9n%C3%A9gal)
