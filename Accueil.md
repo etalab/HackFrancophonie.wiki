@@ -1,6 +1,6 @@
 Bienvenue sur le wiki HackFrancophonie !
 
-Ici vous trouverez un guide complet pour l'ajout de jeux de données : 
+Voici le guide pour ajouter des données :
 
 1. Créer une nouvelle page pour votre jeu de données : Bouton **New Page** en haut à droite 
 2. Copier coller le tableau de présentation d'un jeu de donnée type présent [ici](https://github.com/etalab/HackFrancophonie/wiki/Jeu-de-donn%C3%A9es-%C3%A0-prendre-pour-mod%C3%A8le/edit) 
