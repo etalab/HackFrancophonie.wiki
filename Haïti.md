@@ -1,1 +1,1 @@
-[Abris d'urgences Haïti 2011](https://github.com/etalab/HackFrancophonie/wiki/Abris-d%27urgence-Ha%C3%AFti-2011)
+[Géolocalisation des abris d'urgences Haïti](https://github.com/etalab/HackFrancophonie/wiki/Abris-d%27urgence-Ha%C3%AFti-2011)
