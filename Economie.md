@@ -2,4 +2,4 @@
 * [Analyse du marché de la fourniture d'accès à internet au Sénégal 2006-2012](https://github.com/etalab/HackFrancophonie/wiki/Analyse-du-march%C3%A9-de-la-fourniture-d%27acc%C3%A8s-%C3%A0-internet-au-S%C3%A9n%C3%A9gal-2006-2012)
 * [Attribution de marchés publics au Sénégal 2010 2013](https://github.com/etalab/HackFrancophonie/wiki/Attribution-de-march%C3%A9s-publics-au-S%C3%A9n%C3%A9gal-2010-2013)
 * [Indice national des prix à la consommation au Sénégal 2009-2014](https://github.com/etalab/HackFrancophonie/wiki/Indice-national-des-prix-%C3%A0-la-consommation-au-S%C3%A9n%C3%A9gal-2009-2014)
-* [Production d'arachides au Sénégal](https://github.com/etalab/HackFrancophonie/wiki/Production-d%27arachides-au-S%C3%A9n%C3%A9gal-1961-2007)
+* [Production d'arachides au Sénégal 1961-2007](https://github.com/etalab/HackFrancophonie/wiki/Production-d%27arachides-au-S%C3%A9n%C3%A9gal-1961-2007)
