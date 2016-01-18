@@ -8,7 +8,7 @@
 | Durée | 1976-2013 |
 | Fréquence | Tous les 10-11 ans |
 | Granularité | Homme / Femme |
-| Couverture spatiale | Zone urbaine / Zone rurale, Sénégal |
+| Couverture spatiale | Zone urbaine / Zone rurale, [[Sénégal]] |
 | Variables | Année, Homme, Femme, Urbaine, Rurale, Total |
 | Réutilisation | N.C. |
-| Thème | Socité |
+| Thème | [[Socité]] |
