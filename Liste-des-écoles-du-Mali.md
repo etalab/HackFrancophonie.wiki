@@ -3,7 +3,7 @@
 | Description | Ce jeu de données donne des indications sur les écoles du Mali, notamment sur les lattrines et les points d'eau |
 | Lien du téléchargement | https://raw.githubusercontent.com/opendatamali/datasets/master/ecole-mali/MLI_schools.csv |
 | Producteur | Open Data Mali, Mali |
-| Licence | N.C. |
+| Licence | Odc-pddl |
 | Format  | CSV |
 | Durée | N.C. |
 | Fréquence | N.C. |
