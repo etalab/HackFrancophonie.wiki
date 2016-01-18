@@ -1,4 +1,4 @@
-[6 jeux de données disponibles sur Open Data Mali](http://opendata.ml/)
+6 jeux de données disponibles sur [Open Data Mali](http://opendata.ml/)
 * [Bureaux de vote election présidentielle 2013](https://github.com/opendatamali/datasets/tree/master/bureaux-vote-PRM2013)
 * [Candidats élection présidentielle 2013](https://github.com/opendatamali/datasets/tree/master/candidats-PRM2013)
 * [Liste des écoles du Mali](https://github.com/opendatamali/datasets/tree/master/ecole-mali)
