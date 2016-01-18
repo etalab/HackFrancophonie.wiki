@@ -2,7 +2,7 @@
 |----|----|
 | Description | Ce jeu de données sert d'exemple aux prochains jeux de données |
 | Lien du téléchargement | Iici un lien vers le téléchargement |
-| Producteur | Nom du Producteur, Pays |
+| Producteur | Nom du Producteur, [[Pays]] |
 | Licence | ODBL/Licence ouverte/etc |
 | Format  | CSV/JSON/CSS/etc |
 | Durée | Période concernée |
@@ -11,4 +11,4 @@
 | Couverture spatiale | Type de zone couverte : ville, pays, région, nom de la zone concernée|
 | Variables | Liste des variables |
 | Réutilisation | Exemple de réutilisation |
-| Thème | Thème du jeu de donnée |
+| Thème | [[Thème du jeu de donnée]] |
