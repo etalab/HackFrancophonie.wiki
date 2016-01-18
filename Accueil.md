@@ -10,6 +10,6 @@ Ici vous trouverez un guide complet pour l'ajout de jeux de données :
 * Ensuite il faut référencer le jeu de données sur les page pays et catégories correspondantes
 
 5. Se rendre sur la page du pays et cliquer sur Edit en haut à droite
-6. Rajouter le jeu de donnée :  * [[Nom de la page du jeu de donnée]]
+6. Rajouter le jeu de donnée :  * '[[Nom de la page du jeu de donnée]]
 7. Faire de même pour la catégorie 
 8. Répeter !
