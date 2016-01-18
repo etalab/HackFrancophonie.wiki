@@ -11,4 +11,4 @@
 | Couverture spatiale | pays, Mali  |
 | Variables | Région, Académie, Centre d'animation pédagogique, Cercle, Commune, Nom de l'établissement, Localités, X, Y, Code établissement, Localisation, Cycle, Statut, Présence de restautant, Présence de latrines, Présence de latrines filles séparées, Nombre de latrines, Eau potable, Garçons, Filles, Total, Nombre d'enseignants |
 | Réutilisation |  |
-| Thème | Education |
+| Thème | [[Education]] |
