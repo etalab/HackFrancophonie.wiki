@@ -1,4 +1,4 @@
-6 jeux de données disponibles sur [Open Data Mali](http://opendata.ml/)
+6 jeux de données disponibles sur [Open Data Mali](http://opendata.ml/) dont :
 * [Liste des bureaux de vote de l'élection présidentielle de 2013](https://github.com/etalab/HackFrancophonie/wiki/Bureaux-de-vote-election-pr%C3%A9sidentielle-2013)
 * [Liste des candidats à l'élection présidentielle de 2013](https://github.com/etalab/HackFrancophonie/wiki/Candidats-%C3%A9lection-pr%C3%A9sidentielle-2013)
 * [Liste des écoles du Mali](https://github.com/etalab/HackFrancophonie/wiki/Liste-des-%C3%A9coles-du-Mali)
