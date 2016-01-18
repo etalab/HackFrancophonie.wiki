@@ -3,7 +3,7 @@
 |----|----|
 | Description | Ce jeu de données donne la liste des bureaux de votes de l'élection présidentielle de 2013 |
 | Lien du téléchargement | https://github.com/opendatamali/datasets/blob/master/bureaux-vote-PRM2013/liste-bureaux-vote.csv |
-| Producteur | Open Data Mali |
+| Producteur | Open Data Mali, Mali |
 | Licence | N.C|
 | Format  | CSV |
 | Durée | N.C. |
