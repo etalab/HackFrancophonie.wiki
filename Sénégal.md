@@ -29,4 +29,5 @@
 
 [Données Banque Mondiale](http://data.worldbank.org/country/senegal)
 
-[Carte communautaire OpenStreetMap Sénégal](http://wiki.openstreetmap.org/wiki/WikiProject_Senegal)
+[Open Street Map Sénégal](http://wiki.openstreetmap.org/wiki/WikiProject_Senegal) 
+* [Carte communautaire OpenStreetMap Sénégal](http://wiki.openstreetmap.org/wiki/WikiProject_Senegal)
