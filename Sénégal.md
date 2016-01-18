@@ -1,7 +1,7 @@
 [21 jeux de données disponibles sur Sénégalouvert.org](http://senegalouvert.org/data) :
 * [Géolocalisation des caméras de vidéosurveillance à Dakar](https://github.com/etalab/HackFrancophonie/wiki/G%C3%A9olocalisation-des-cam%C3%A9ras-de-vid%C3%A9osurveillance-%C3%A0-Dakar)
 * [Répartition de la population du Sénégal selon le sexe](https://github.com/etalab/HackFrancophonie/wiki/R%C3%A9partition-de-la-population-du-S%C3%A9n%C3%A9gal-selon-le-sexe) 
-* https://github.com/senegalouvert/Decoupage-Administratif
+* [Découpage administratif du Sénégal](https://github.com/etalab/HackFrancophonie/wiki/D%C3%A9coupage-Administratif-du-S%C3%A9n%C3%A9gal)
 * https://github.com/senegalouvert/bce-data
 * https://github.com/senegalouvert/Observatoires-Internet
 * https://github.com/senegalouvert/Marches_Publics
