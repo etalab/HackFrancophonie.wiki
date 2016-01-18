@@ -11,4 +11,4 @@
 | Couverture spatiale | ville, Dakar |
 | Variables | Point, Coordonnée |
 | Réutilisation | [Visualisation par MapBox](https://github.com/senegalouvert/Videosurveillance-Dakar/blob/master/data/cameras.geojson) |
-| Thème | Sécurité |
+| Thème | [[Sécurité]] |
