@@ -1,0 +1,14 @@
+| Paramètre | Spécification |
+|----|----|
+| Description | Liste des candidats au premier tour de l'élection présidentielle de 2013 |
+| Lien du téléchargement | https://raw.githubusercontent.com/senegalouvert/Videosurveillance-Dakar/master//data/cameras.geojson |
+| Producteur | Open Data Mali, Mali |
+| Licence | N.C |
+| Format  | CSV |
+| Durée | N.C. |
+| Fréquence | N.C. |
+| Granularité | Individu |
+| Couverture spatiale | N.C |
+| Variables | Rang, Civilité, Nom, Prénom |
+| Réutilisation | |
+| Thème | Société |
