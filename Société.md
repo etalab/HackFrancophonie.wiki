@@ -1,1 +1,2 @@
 * [Répartition de la population du Sénégal selon le sexe](https://github.com/etalab/HackFrancophonie/wiki/R%C3%A9partition-de-la-population-du-S%C3%A9n%C3%A9gal-selon-le-sexe)
+* [Découpage Administratif du Sénégal](https://github.com/etalab/HackFrancophonie/wiki/D%C3%A9coupage-Administratif-du-S%C3%A9n%C3%A9gal)
