@@ -1,2 +1,3 @@
 * [Liste des entreprises au Sénégal](https://github.com/etalab/HackFrancophonie/wiki/Liste-des-entreprises-au-S%C3%A9n%C3%A9gal)
 * [Analyse du marché de la fourniture d'accès à internet au Sénégal 2006-2012](https://github.com/etalab/HackFrancophonie/wiki/Analyse-du-march%C3%A9-de-la-fourniture-d%27acc%C3%A8s-%C3%A0-internet-au-S%C3%A9n%C3%A9gal-2006-2012)
+* [Attribution de marchés publics au Sénégal 2010 2013](https://github.com/etalab/HackFrancophonie/wiki/Attribution-de-march%C3%A9s-publics-au-S%C3%A9n%C3%A9gal-2010-2013)
