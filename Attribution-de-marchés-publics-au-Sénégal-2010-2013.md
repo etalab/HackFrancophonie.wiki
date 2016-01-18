@@ -8,7 +8,7 @@
 | Durée | 2010-2013 |
 | Fréquence | N.C.|
 | Granularité | Entreprise |
-| Couverture spatiale | Pays, Sénégal |
+| Couverture spatiale | Pays, [[Sénégal]] |
 | Variables | numero, date, code, année, titre, mode, type, entité, sous-entité, montant, devise, taxes, titulaire |
 | Réutilisation | N.C. |
-| Thème | Economie |
+| Thème | [[Economie]] |
