@@ -8,7 +8,7 @@
 | Durée | Période concernée |
 | Fréquence | Fréquence de remontée des données |
 | Granularité | Degré de précision du jeu de données|
-| Couverture spatiale | type de zone couverte : ville, pays, région, nom de la zone concernée|
+| Couverture spatiale | Type de zone couverte : ville, pays, région, nom de la zone concernée|
 | Variables | Liste des variables |
-| Réutilisation | exemple de réutilisation |
+| Réutilisation | Exemple de réutilisation |
 | Thème | Thème du jeu de donnée |
