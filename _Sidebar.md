@@ -7,5 +7,6 @@
 * [Sénégal](https://github.com/etalab/HackFrancophonie/wiki/S%C3%A9n%C3%A9gal)
 
 [Données classées par thème](https://github.com/etalab/HackFrancophonie/wiki/Acc%C3%A8s-par-th%C3%A8me)
-* [Sécurité](https://github.com/etalab/HackFrancophonie/wiki/S%C3%A9curit%C3%A9) 
+* [Economie](https://github.com/etalab/HackFrancophonie/wiki/Economie)
+* [Sécurité](https://github.com/etalab/HackFrancophonie/wiki/S%C3%A9curit%C3%A9)
 * [Société](https://github.com/etalab/HackFrancophonie/wiki/Soci%C3%A9t%C3%A9)
