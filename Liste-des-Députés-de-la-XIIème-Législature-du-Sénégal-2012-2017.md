@@ -8,7 +8,7 @@
 | Durée | 2012-2017 |
 | Fréquence | Tous les 5 ans |
 | Granularité | Député |
-| Couverture spatiale | Pays, Sénégal |
+| Couverture spatiale | Pays, [[Sénégal]] |
 | Variables | Prénom, Nom, Email |
 | Réutilisation | N.C. |
-| Thème | Démocratie |
+| Thème | [[Démocratie]] |
