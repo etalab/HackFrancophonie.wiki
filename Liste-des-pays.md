@@ -10,4 +10,4 @@
 
 [Sénégal](https://github.com/etalab/HackFrancophonie/wiki/S%C3%A9n%C3%A9gal)
 
-
+<<AllPagesListedespays>>
