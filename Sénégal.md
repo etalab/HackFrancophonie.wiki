@@ -3,7 +3,7 @@
 * [Répartition de la population du Sénégal selon le sexe](https://github.com/etalab/HackFrancophonie/wiki/R%C3%A9partition-de-la-population-du-S%C3%A9n%C3%A9gal-selon-le-sexe) 
 * [Découpage administratif du Sénégal](https://github.com/etalab/HackFrancophonie/wiki/D%C3%A9coupage-Administratif-du-S%C3%A9n%C3%A9gal)
 * [Liste des entreprises au Sénégal](https://github.com/etalab/HackFrancophonie/wiki/Liste-des-entreprises-au-S%C3%A9n%C3%A9gal)
-* https://github.com/senegalouvert/Observatoires-Internet
+* [Analyse du marché de la fourniture d'accès à internet au Sénégal 2006-2012](https://github.com/etalab/HackFrancophonie/wiki/Analyse-du-march%C3%A9-de-la-fourniture-d%27acc%C3%A8s-%C3%A0-internet-au-S%C3%A9n%C3%A9gal-2006-2012)
 * https://github.com/senegalouvert/Marches_Publics
 * https://github.com/senegalouvert/Indice_National_Prix_Consommation
 * https://github.com/senegalouvert/population-senegal-recensee
