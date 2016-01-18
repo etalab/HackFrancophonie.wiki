@@ -4,9 +4,9 @@
 * [Liste des écoles du Mali](https://github.com/opendatamali/datasets/tree/master/ecole-mali)
 * [Listes codifiée de toutes les localités au Mali](https://github.com/opendatamali/datasets/tree/master/localites-mali)
 
-[Données Open Data for Africa](http://mali.opendataforafrica.org/)
+Données [Open Data for Africa](http://mali.opendataforafrica.org/)
 
-[Données Banque Mondiale](http://donnees.banquemondiale.org/pays/mali)
+Données [Banque Mondiale](http://donnees.banquemondiale.org/pays/mali)
 
 Données potentielles...
 
