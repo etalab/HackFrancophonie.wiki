@@ -1,14 +1,14 @@
 | Paramètre | Spécification |
 |----|----|
-| Description | Ce jeu de données donne la liste des bureaux de votes de l'élection présidentielle de 2013 |
-| Lien du téléchargement | https://github.com/opendatamali/datasets/blob/master/bureaux-vote-PRM2013/liste-bureaux-vote.csv |
-| Producteur | Open Data Mali |
-| Licence | N.C|
-| Format  | CSV |
-| Durée | N.C. |
-| Fréquence | N.C. |
-| Granularité | Liste |
-| Couverture spatiale | pays, Mali |
-| Variables | Liste |
-| Réutilisation |  |
-| Thème | Société |
+| Description | Ce jeu de données sert d'exemple aux prochains jeux de données |
+| Lien du téléchargement | Iici un lien vers le téléchargement |
+| Producteur | Nom du Producteur, Pays |
+| Licence | ODBL/Licence ouverte/etc |
+| Format  | CSV/JSON/CSS/etc |
+| Durée | Période concernée |
+| Fréquence | Fréquence de remontée des données |
+| Granularité | Degré de précision du jeu de données|
+| Couverture spatiale | type de zone couverte : ville, pays, région, nom de la zone concernée|
+| Variables | Liste des variables |
+| Réutilisation | exemple de réutilisation |
+| Thème | Thème du jeu de donnée |
