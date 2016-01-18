@@ -31,5 +31,5 @@
 [Données Banque Mondiale](http://data.worldbank.org/country/senegal)
 * [Statistiques sur l'éducation au Sénégal 1960-2011](https://github.com/etalab/HackFrancophonie/wiki/Education-au-S%C3%A9n%C3%A9gal)
 
-[Données des Nations Unies]
+Données des Nations Unies
 * [Production d'arachides au Sénégal](https://github.com/etalab/HackFrancophonie/wiki/Production-d%27arachides-au-S%C3%A9n%C3%A9gal-1961-2007)
