@@ -4,7 +4,7 @@
 | Lien du téléchargement | https://github.com/senegalouvert/Indice_National_Prix_Consommation/blob/master/data/indice_national_prix_consommation.csv |
 | Producteur | Agence Nationale de la Statistique et de la Démographie (ANSD) |
 | Licence | Licence ODbL (Open Database Licence) |
-| Format  | CSV / JSON |
+| Format  | CSV |
 | Durée | 2009-2014 |
 | Fréquence | Mensuelle, du 1er à la fin du mois |
 | Granularité | Zones écologiques/économiques, à savoir le Sud, le Nord, le Centre Nord, l’Ouest et le Centre Sud. Ces cinq zones sont représentées respectivement par : Kolda Saint Louis Diourbel Dakar Kaolack. |
