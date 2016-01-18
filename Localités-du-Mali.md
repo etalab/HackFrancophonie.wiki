@@ -10,5 +10,5 @@
 | Granularité | Coordonnée géographique |
 | Couverture spatiale | pays, Mali |
 | Variables | Code Unique, Région, Cercle, Commune, Village/Fraction/Quartier; Coordonnées GPS, Longitude, Latitude, Code du parent |
-| Réutilisation | [Visualisation par MapBox](https://github.com/senegalouvert/Videosurveillance-Dakar/blob/master/data/cameras.geojson) |
+| Réutilisation |  |
 | Thème | Société |
