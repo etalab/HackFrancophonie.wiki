@@ -8,8 +8,8 @@
 | Format  | CSV |
 | Durée | N.C. |
 | Fréquence | N.C. |
-| Granularité | Liste |
+| Granularité | Bureau de vote |
 | Couverture spatiale | pays, Mali |
-| Variables | REGION,CERCLE,COMMUNE,VFQ,CV,BV,ELECTEURS Masculins","ELECTEURS Féminins","ELECTEURS"|
+| Variables | Région, Cercle, Commune, Village/Fraction/Quartier, Centre de vote, Bureau de vote, Electeurs Masculins, Electeurs Féminins, Total Electeurs |
 | Réutilisation |  |
 | Thème | Société |
