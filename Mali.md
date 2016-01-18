@@ -11,5 +11,5 @@ Données [Banque Mondiale](http://donnees.banquemondiale.org/pays/mali)
 Données potentielles...
 
 [Institut National de la Statistique](http://www.instat-mali.org/)
-* [Nada : Enquêtes et Recensements du Système Statistique National du Mali](http://www.instat-mali.org/nada/index.php/catalog)
+* Nada : [Enquêtes et Recensements du Système Statistique National du Mali](http://www.instat-mali.org/nada/index.php/catalog)
 
