@@ -8,7 +8,7 @@
 | Durée | N.C. |
 | Fréquence | N.C.|
 | Granularité | Entreprise |
-| Couverture spatiale | Pays, Sénégal |
+| Couverture spatiale | Pays, [[Sénégal]] |
 | Variables | Dénonimation, Date de création, Siège social, Forme juridique, Secteur d'activite, Registre de commerce, url, Capital |
 | Réutilisation | N.C. |
-| Thème | Economie |
+| Thème | [[Economie]] |
