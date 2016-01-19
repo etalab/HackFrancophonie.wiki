@@ -14,4 +14,3 @@ Voici le guide pour ajouter des données :
 7. Faire de même pour la catégorie 
 8. Répeter !
 
-'[[Democratie]]
