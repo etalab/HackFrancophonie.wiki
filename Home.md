@@ -13,3 +13,5 @@ Voici le guide pour ajouter des données :
 6. Rajouter le jeu de données :  * '[[Nom de la page du jeu de donnée]]
 7. Faire de même pour la catégorie 
 8. Répeter !
+
+'[[Democratie]]
