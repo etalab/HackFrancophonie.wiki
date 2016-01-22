@@ -2,7 +2,7 @@
 |----|----|
 | Description | Décès dûs aux SIDA par année |
 | Lien du téléchargement | https://github.com/senegalouvert/Deces-dus-au-SIDA/blob/master/data/deces-dus-au-sida.csv |
-| Producteur | United Nations, [[Senegal]] |
+| Producteur | United Nations, [[Sénégal]] |
 | Licence | N.C. |
 | Format  | CSV |
 | Durée | 1990 - 2012 |
