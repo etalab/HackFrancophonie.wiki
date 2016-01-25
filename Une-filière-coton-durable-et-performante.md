@@ -1,4 +1,4 @@
-**Problématique :**
+**Problématique**
 
 (à affiner) La filière du coton joue un rôle social et économique très important au Burkina Faso. Cette atelier propose d'explorer comment renforcer et pérenniser la filière coton dans le pays tout en assurant un développement durable, notamment concernant l'utilisation des ressources en eau.
 
