@@ -6,13 +6,14 @@ Cette atelier, proposé par IFC et GODAN, propose d'explorer comment les donnée
 
 L'analyse de la problématique poura prendre en compte : 1) les ressources en eau au Burkina Faso et les effets du changement climatique, 2) l'augmentation potentielle de la production de coton, compte tenu du cout des moyens d'irrigation et de l'accès aux ressources en eau, et 3) l'analyse socio-économique d'un coton-culteur, en considérant également les différentes techniques d'irrigation et de gestion des eaux pour les cultures de rotation et les saisons sèches.
 
-## Jeux de données
+## Données et ressources
 * Carte des petits barrages
 * Carte des aquifères
 * Carte des champs de coton
 * Données économiques et démographiques sur les coton-culteurs
 * Données météorologiques et climatiques pour le Burkina Faso
 * [Chiffres exportation Burkina](http://atlas.media.mit.edu/en/profile/country/bfa/#Exports)
+* [IRD, Why an Atlas of Lakes and Reservoirs in Burkina Faso?, 2007](http://www.ird.fr/informatique-scientifique/documents/fasomab/AfricaGIS_Cecchi_IRD.pdf)
 
 ## Participants
 * IFC (International Finance Corporation)
