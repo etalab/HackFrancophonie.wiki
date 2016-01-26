@@ -1,4 +1,4 @@
-**Problématique**
+**Description**
 
 (à affiner) Plus d'un quart de la population vit de la production de coton au Burkina Faso. La filière joue un rôle social et économique très important pour le pays, mais dans le même temps, pose des questions en terme de développement durable, sur la bonne gestion des sols, l'utilisation des ressources en eau. et son impact économique à long terme.
 
