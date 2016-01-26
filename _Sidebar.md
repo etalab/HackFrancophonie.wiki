@@ -1,3 +1,6 @@
+[Ateliers]
+* [Filière coton]
+* [Cartographie des écoles]
 
 [Données classées par pays](https://github.com/etalab/HackFrancophonie/wiki/Liste-des-pays)
 * [Burkina Faso](https://github.com/etalab/HackFrancophonie/wiki/Burkina-Faso)
