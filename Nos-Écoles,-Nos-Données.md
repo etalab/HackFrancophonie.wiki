@@ -1,4 +1,4 @@
-# Description
+## Description
 
 Les projet NENDO (Nos Écoles, Nos Données) est une application qui permet la visualisation et l'analyse de données sur les écoles et leur environnement au Burkina Faso. Le projet a la possibilité de générer un impact important pour le pays, à travers notamment des opportunités de collaboration inédite entre administrations, chercheurs et société civile pour co-créer et utiliser des jeux de données essentiels sur l’éducation, et assurer leur pérennisation.  
 
@@ -6,8 +6,8 @@ L'IRD et l'INSS, à travers le projet PIGéO , ont démarré une collecte de don
 
 Cet atelier propose de faire un point sur l'avancée du projet et de réfléchir à son extension à l'ensemble du territoire à travers l'utilisation de méthodes de collecte données innovantes. 
 
-# Jeux de données
+## Jeux de données
 * Liste des écoles géolocalisées
 
-# Participants
+## Participants
 * Open Data Burkina Faso
