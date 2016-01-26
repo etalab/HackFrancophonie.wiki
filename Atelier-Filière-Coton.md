@@ -12,7 +12,7 @@ L'analyse de la problématique poura prendre en compte : 1) les ressources en ea
 * Carte des champs de coton
 * Données économiques et démographiques sur les coton-culteurs
 * Données météorologiques et climatiques pour le Burkina Faso
-* Exportation de coton
+* [Chiffres exportation Burkina](http://atlas.media.mit.edu/en/profile/country/bfa/#Exports)
 
 **Participants**
 * IFC (International Finance Corporation)
