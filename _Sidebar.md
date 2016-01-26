@@ -1,3 +1,8 @@
+[Accueil] (https://github.com/etalab/HackFrancophonie/wiki/Accueil)
+
+***
+
+
 Ateliers
 * [Filière coton](https://github.com/etalab/HackFrancophonie/wiki/Atelier-Fili%C3%A8re-Coton)
 * [Cartographie des écoles] (https://github.com/etalab/HackFrancophonie/wiki/Nos-%C3%89coles,-Nos-Donn%C3%A9es)
