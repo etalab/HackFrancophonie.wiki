@@ -1,5 +1,5 @@
 [Ateliers]
-* [Filière coton]
+* [Filière coton](https://github.com/etalab/HackFrancophonie/wiki/Atelier-Fili%C3%A8re-Coton)
 * [Cartographie des écoles]
 
 [Données classées par pays](https://github.com/etalab/HackFrancophonie/wiki/Liste-des-pays)
