@@ -2,6 +2,7 @@
 
 ***
 
+[Liste organisations participantes] (https://github.com/etalab/HackFrancophonie/wiki/Liste-des-participants)
 
 Ateliers
 * [Filière coton](https://github.com/etalab/HackFrancophonie/wiki/Atelier-Fili%C3%A8re-Coton)
