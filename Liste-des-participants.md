@@ -15,7 +15,7 @@
 * Wanep Côte d'Ivoire
 
 ### France
-Etalab
+* Etalab
 
 ### Haïti
 * Comité Interministériel sur les Technologies de l'Information 
