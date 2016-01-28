@@ -9,7 +9,7 @@
 | Durée | 1995 - 2011 |
 | Fréquence | Annuelle |
 | Granularité | N.C |
-| Couverture spatiale | Type de zone couverte : pays, [[Sénégal]] |
+| Couverture spatiale | pays, [[Sénégal]] |
 | Variables | Pays, Annnée, Unité, Consommation de carburéacteurs |
 | Réutilisation | |
 | Thème | [[Economie]] |
