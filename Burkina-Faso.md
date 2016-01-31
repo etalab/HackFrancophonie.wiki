@@ -1,1 +1,1 @@
-Burkina Faso
+Données du portail [Open Data Burkina](http://data.gov.bf/)
