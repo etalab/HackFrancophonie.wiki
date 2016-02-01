@@ -1,7 +1,7 @@
 | Paramètre | Spécification |
 |----|----|
-| Description | Ce jeu de données  |
-| Lien du téléchargement | Iici un lien vers le téléchargement |
+| Description | Ce jeu de donnée donne des informations sur le commerce de coton depuis 1996  |
+| Lien du téléchargement | https://github.com/senegalouvert/commerce-des-marchandises-coton/blob/master/data/Commerce-des-marchandises-Coton.csv |
 | Producteur | Division Statistique des Nations Unis, |
 | Licence |  |
 | Format  | CSV |
