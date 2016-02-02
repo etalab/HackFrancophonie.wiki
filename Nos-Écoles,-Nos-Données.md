@@ -7,7 +7,7 @@ L'IRD et l'INSS, à travers le projet PIGéO , ont démarré une collecte de don
 Cet atelier propose de faire un point sur l'avancée du projet et de réfléchir à son extension à l'ensemble du territoire à travers l'utilisation de méthodes de collecte données innovantes. 
 
 ## Jeux de données
-* Liste des écoles géolocalisées
+* [Liste des écoles géolocalisées](http://data.gov.bf/dataset/la-geolocalisation-des-ecoles-de-ouagadougou-au-burkina)
 
 ## Participants
 * Open Data Burkina Faso
