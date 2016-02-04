@@ -1,3 +1,9 @@
+
+
+```
+
+| Paramètre | Spécification |
+|----|----|
 | Description | Wiki rassemblant les données urbaines de six villes pilotes en RDC collectées par des agents communaux|
 | Lien du téléchargement | http://urbacongo.info |
 | Producteur | PDU- Banque Mondiale, [[République Démocratique du Congo]] |
