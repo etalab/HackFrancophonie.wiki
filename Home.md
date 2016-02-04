@@ -1,4 +1,4 @@
-Bienvenue sur le wiki HackFrancophonie !
+## **Bienvenue sur le wiki HackFrancophonie !**
 
 Ce wiki sert a proposer des ateliers et à identifier et documenter les jeux de données utiles pour l'open data camp HackFrancophonie .
 
