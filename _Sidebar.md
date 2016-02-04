@@ -16,6 +16,7 @@ Ateliers
 * [Ile Maurice](https://github.com/etalab/HackFrancophonie/wiki/Ile-Maurice)
 * [Mali](https://github.com/etalab/HackFrancophonie/wiki/Mali)
 * [Sénégal](https://github.com/etalab/HackFrancophonie/wiki/S%C3%A9n%C3%A9gal)
+* [[République Démocratique du Congo]]
 
 [Données classées par thème](https://github.com/etalab/HackFrancophonie/wiki/Acc%C3%A8s-par-th%C3%A8me)
 * [Démocratie](https://github.com/etalab/HackFrancophonie/wiki/D%C3%A9mocratie)
