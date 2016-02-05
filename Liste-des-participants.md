@@ -16,6 +16,7 @@
 
 ### France
 * [Etalab](http://www.etalab.gouv.fr/)
+CFI, l'agence française de coopération médias
 
 ### Haïti
 * Comité Interministériel sur les Technologies de l'Information 
