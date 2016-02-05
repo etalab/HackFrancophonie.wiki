@@ -5,9 +5,9 @@
 [Liste organisations participantes] (https://github.com/etalab/HackFrancophonie/wiki/Liste-des-participants)
 
 Ateliers
-** [Filière coton](https://github.com/etalab/HackFrancophonie/wiki/Atelier-Fili%C3%A8re-Coton)
-** [Cartographie des écoles] (https://github.com/etalab/HackFrancophonie/wiki/Nos-%C3%89coles,-Nos-Donn%C3%A9es)
-** [Transparence des élections] (https://github.com/etalab/HackFrancophonie/wiki/Transparence-des-%C3%A9lections)
+* [Filière coton](https://github.com/etalab/HackFrancophonie/wiki/Atelier-Fili%C3%A8re-Coton)
+* [Cartographie des écoles] (https://github.com/etalab/HackFrancophonie/wiki/Nos-%C3%89coles,-Nos-Donn%C3%A9es)
+* [Transparence des élections] (https://github.com/etalab/HackFrancophonie/wiki/Transparence-des-%C3%A9lections)
 
 * [[Idées d'ateliers potentiels]]
 
