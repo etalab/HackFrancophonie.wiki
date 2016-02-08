@@ -7,6 +7,7 @@
 * Balai Citoyen
 * Lefaso.net
 * Jokkolabs Ouaga
+* Ministère de l'Education Nationale
 
 ### Côte d'Ivoire
 * Centre d'Information et de Communication Gouvernementale
@@ -35,3 +36,4 @@
 * Banque Mondiale
 * GODAN (Global Open Data for Agriculture and Nutrition)
 * IFC
+* OGP
