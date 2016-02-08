@@ -2,6 +2,6 @@ Données de la [Banque Mondiale](http://www.google.fr/url?sa=t&rct=j&q=&esrc=s&s
 
 Données [Open Data for Africa](http://benin.opendataforafrica.org/) 
 
-Liste des entreprises [CCI](http://www.ccibenin.org/index.php/repertoire-entreprises.html)
+Liste des entreprises (fichiers pdf) [CCI](http://www.ccibenin.org/index.php/repertoire-entreprises.html)
 
 Budgets (fichiers pdf) : http://www.budget.finances.gouv.bj/index.php?id=21 
