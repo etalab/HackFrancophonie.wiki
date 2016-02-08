@@ -5,11 +5,10 @@
 [Liste organisations participantes] (https://github.com/etalab/HackFrancophonie/wiki/Liste-des-participants)
 
 Ateliers
-* [Idées d'ateliers](https://github.com/etalab/HackFrancophonie/wiki/Id%C3%A9es-d%27ateliers-potentiels/)
+* [[Idées d'ateliers potentiels]]
 * [Filière coton](https://github.com/etalab/HackFrancophonie/wiki/Atelier-Fili%C3%A8re-Coton)
 * [Cartographie des écoles] (https://github.com/etalab/HackFrancophonie/wiki/Nos-%C3%89coles,-Nos-Donn%C3%A9es)
 * [Transparence des élections] (https://github.com/etalab/HackFrancophonie/wiki/Transparence-des-%C3%A9lections)
-* [[Idées d'ateliers potentiels]]
 
 [Données classées par pays](https://github.com/etalab/HackFrancophonie/wiki/Liste-des-pays)
 * [[Bénin]]
