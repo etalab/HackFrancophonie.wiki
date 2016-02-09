@@ -1,4 +1,4 @@
-[Accueil] (https://github.com/etalab/HackFrancophonie/wiki/Accueil)
+[Accueil] (https://github.com/etalab/HackFrancophonie/wiki/Home)
 
 ***
 
