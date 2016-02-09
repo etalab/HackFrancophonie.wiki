@@ -9,7 +9,7 @@
 * [Recensement de la population du Sénégal (1976, 1988, 2002, 2013)](https://github.com/etalab/HackFrancophonie/wiki/Recensement-de-la-population-du-S%C3%A9n%C3%A9gal-%281976,-1988,-2002,-2013%29)
 * [Liste des députés de la XIIème Législature du Sénégal 2012-2017](https://github.com/etalab/HackFrancophonie/wiki/Liste-des-D%C3%A9put%C3%A9s-de-la-XII%C3%A8me-L%C3%A9gislature-du-S%C3%A9n%C3%A9gal-2012-2017)
 * [[Consommation de carburéacteurs au Sénégal]]
-* https://github.com/senegalouvert/commerce-des-marchandises-Cereales
+* [[Production de coton au Sénégal 1996 2012]]
 * https://github.com/senegalouvert/commerce-des-marchandises-et-ouvrages-en-etain
 * https://github.com/senegalouvert/commerce-des-marchandises-coton
 * https://github.com/senegalouvert/commerce-des-marchandises-animaux-vivants
