@@ -13,7 +13,7 @@
 * [[Commerce du coton au Sénégal 1996-2012]]
 * [[Commerce d'étain au Sénégal 1996-2012]]
 * [[Commerce des animaux vivants au Sénégal 1996 2012]]
-* https://github.com/senegalouvert/Deces-dus-au-SIDA
+* [[Décès par an dus au SIDA au Sénégal 2012-1990]]
 * https://github.com/senegalouvert/electricite-total
 * https://github.com/senegalouvert/elevage-primaire
 * https://github.com/senegalouvert/elevage-transforme
