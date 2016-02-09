@@ -8,6 +8,7 @@
 * [Indice national des prix à la consommation au Sénégal 2009-2014](https://github.com/etalab/HackFrancophonie/wiki/Indice-national-des-prix-%C3%A0-la-consommation-au-S%C3%A9n%C3%A9gal-2009-2014)
 * [Recensement de la population du Sénégal (1976, 1988, 2002, 2013)](https://github.com/etalab/HackFrancophonie/wiki/Recensement-de-la-population-du-S%C3%A9n%C3%A9gal-%281976,-1988,-2002,-2013%29)
 * [Liste des députés de la XIIème Législature du Sénégal 2012-2017](https://github.com/etalab/HackFrancophonie/wiki/Liste-des-D%C3%A9put%C3%A9s-de-la-XII%C3%A8me-L%C3%A9gislature-du-S%C3%A9n%C3%A9gal-2012-2017)
+* [Production d'arachides au Sénégal](https://github.com/etalab/HackFrancophonie/wiki/Production-d%27arachides-au-S%C3%A9n%C3%A9gal-1961-2007)
 * [[Consommation de carburéacteurs au Sénégal]]
 * [[Production de coton au Sénégal 1996 2012]]
 * [[Commerce d'étain au Sénégal 1996-2012]]
@@ -30,5 +31,3 @@
 [Données Banque Mondiale](http://data.worldbank.org/country/senegal)
 * [Statistiques sur l'éducation au Sénégal 1960-2011](https://github.com/etalab/HackFrancophonie/wiki/Education-au-S%C3%A9n%C3%A9gal)
 
-Données des Nations Unies
-* [Production d'arachides au Sénégal](https://github.com/etalab/HackFrancophonie/wiki/Production-d%27arachides-au-S%C3%A9n%C3%A9gal-1961-2007)
