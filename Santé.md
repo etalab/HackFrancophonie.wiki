@@ -1,1 +1,1 @@
-Santé 
+[[Décès par an dus au SIDA au Sénégal 2012-1990]]
