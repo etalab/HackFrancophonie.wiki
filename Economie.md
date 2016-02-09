@@ -4,3 +4,4 @@
 * [Indice national des prix à la consommation au Sénégal 2009-2014](https://github.com/etalab/HackFrancophonie/wiki/Indice-national-des-prix-%C3%A0-la-consommation-au-S%C3%A9n%C3%A9gal-2009-2014)
 * [Production d'arachides au Sénégal 1961-2007](https://github.com/etalab/HackFrancophonie/wiki/Production-d%27arachides-au-S%C3%A9n%C3%A9gal-1961-2007)
 * [Production de coton au Sénégal 1996-2012](https://github.com/etalab/HackFrancophonie/wiki/Production-de-coton-au-S%C3%A9n%C3%A9gal-1996-2012)
+* [[Commerce d'étain au Sénégal 1996-2012]]
