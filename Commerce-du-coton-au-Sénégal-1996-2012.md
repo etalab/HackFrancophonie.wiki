@@ -1,6 +1,6 @@
 | Paramètre | Spécification |
 |----|----|
-| Description | Production de coton par type |
+| Description | Import et export de coton par type au Sénégal entre 1996 et 2012 |
 | Lien du téléchargement | https://github.com/senegalouvert/commerce-des-marchandises-Cereales/blob/master/data/Commerce-des-marchandises-Cereales.csv |
 | Producteur | UN Data |
 | Licence | N.C. | 
