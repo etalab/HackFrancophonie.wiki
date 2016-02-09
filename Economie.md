@@ -5,3 +5,4 @@
 * [Production d'arachides au Sénégal 1961-2007](https://github.com/etalab/HackFrancophonie/wiki/Production-d%27arachides-au-S%C3%A9n%C3%A9gal-1961-2007)
 * [[Commerce du coton au Sénégal 1996-2012]]
 * [[Commerce d'étain au Sénégal 1996-2012]]
+* [[Commerce des animaux vivants au Sénégal 1996 2012]]
