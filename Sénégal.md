@@ -12,7 +12,7 @@
 * [[Consommation de carburéacteurs au Sénégal]]
 * [[Commerce du coton au Sénégal 1996-2012]]
 * [[Commerce d'étain au Sénégal 1996-2012]]
-* https://github.com/senegalouvert/commerce-des-marchandises-animaux-vivants
+* [[Commerce des animaux vivants au Sénégal 1996 2012]]
 * https://github.com/senegalouvert/Deces-dus-au-SIDA
 * https://github.com/senegalouvert/electricite-total
 * https://github.com/senegalouvert/elevage-primaire
