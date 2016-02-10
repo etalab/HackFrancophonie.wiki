@@ -1,5 +1,21 @@
-L'idée de départ repose sur un projet existant de [plan interactif du réseau des lignes de bus à Managua (Nicaragua)](http://rutas.mapanica.net/) réalisé à partir de données OpenStreetMap, et aurait pour but de reproduire une telle plateforme (dont [le code source](https://github.com/xamanu/mapanica-rutas) est distribué sous licence libre) pour une ou plusieurs villes francophones d'Afrique. Parmi ces pays Madagascar étant celui que je connais le mieux, j'ai immédiatement pensé à Antananarivo dont les transports en bus sont très répandus, avec des lignes et des arrêts bien définis mais un [fonctionnement relativement informel](http://www.citylab.com/commute/2014/02/what-informal-transit-looks-when-you-actually-map-it/8283/), et surtout une information au public laissant beaucoup à désirer. Les plans sont quasiment inexistants et dépassés. En revanche [les données disponibles sur OSM](http://www.openstreetmap.org/#map=15/-18.9044/47.5229&layers=T) sont assez fournies et ne demanderaient pas un effort énorme d'exhaustivité. Même à Madagascar, pays parmi les plus pauvres au monde, les smartphones sont de plus en plus répandus et utilisés comme GPS. Une [communauté OSM](https://www.facebook.com/OpenStreetMap.Madagascar/) y est par ailleurs en plein essor.
+## Description
+L'idée de départ repose sur un projet existant de [plan interactif du réseau des lignes de bus à Managua (Nicaragua)](http://rutas.mapanica.net/) réalisé à partir de données OpenStreetMap, et aurait pour but de reproduire une telle plateforme (dont [le code source](https://github.com/xamanu/mapanica-rutas) est distribué sous licence libre) pour une ou plusieurs villes francophones d'Afrique.
 
-L'objectif est d'arriver à la fin de la journée à un pilote fonctionnel pour une ville. **Un tel projet aurait une réelle utilité dans de nombreuses capitales francophones autres qu'Antananarivo, mais ce sont les participants à cette journée qui auront à en décider.** L'idée étant d'impliquer aussi les acteurs publics présents pour éventuellement libérer des données transport sur OSM, essaimer ces initiatives et pérenniser le projet
+## L'exemple d'Antananarivo (Madagascar)
 
-L'initiative de MapaNica pour Managua est par ailleurs parvenue à [lever les fonds nécessaires](http://support.mapanica.net/index.html) à la publication d'[un plan papier](http://rutas.mapanica.net/mapa/) qui a été [distribué avec succès à la population](http://blog.mapanica.net/la-primera-entrega-de-mapas-fotos/). C'est un exemple à suivre.
+![](https://c2.staticflickr.com/6/5619/21275689052_2e71e97332_h.jpg)
+
+Antananarivo possède un système de transports en commun similaire à celui de Managua. Les bus (_taxi be_) sont en effet très répandus, avec des lignes et des arrêts bien définis mais un [fonctionnement relativement informel](http://www.citylab.com/commute/2014/02/what-informal-transit-looks-when-you-actually-map-it/8283/), et surtout une information au public laissant beaucoup à désirer. Les plans sont quasiment inexistants et dépassés. En revanche [les données disponibles sur OSM](http://www.openstreetmap.org/#map=15/-18.9044/47.5229&layers=T) sont assez fournies et ne demanderaient pas un effort énorme d'exhaustivité. Même à Madagascar, pays parmi les plus pauvres au monde, les smartphones sont de plus en plus répandus et utilisés comme GPS. Une [communauté OSM](https://www.facebook.com/OpenStreetMap.Madagascar/) y est par ailleurs en plein essor.
+
+![](https://c2.staticflickr.com/6/5656/21234065725_c52b107857_h.jpg)
+
+** Objectif
+
+L'objectif est d'arriver à la fin de la journée à un pilote fonctionnel pour une ville. **Un tel projet aurait une réelle utilité dans de nombreuses capitales francophones autres qu'Antananarivo, mais ce sont les participants à cette journée qui auront à en décider.** L'idée étant d'impliquer aussi les acteurs publics présents pour éventuellement libérer des données transport sur OSM, essaimer ces initiatives et pérenniser le projet.
+
+** Plan papier
+
+Au-delà de la plateforme en ligne, dont l'utilité serait multiple, le plan papier reste sans nul doute le moyen le plus simple et abordable pour démocratiser l'information et la mettre entre toutes les mains de la population et des usagés de ces bus.
+L'initiative de MapaNica pour Managua est parvenue à [lever les fonds nécessaires](http://support.mapanica.net/index.html) à la publication d'[un plan papier](http://rutas.mapanica.net/mapa/) qui a été [distribué avec succès](http://blog.mapanica.net/la-primera-entrega-de-mapas-fotos/). Voilà un exemple à suivre !
+
+![Distribution du plan (Managua)](http://blog.mapanica.net/wp-content/uploads/2016/02/IMG_4782.jpg)
