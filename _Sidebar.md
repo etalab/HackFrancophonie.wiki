@@ -9,7 +9,7 @@ Ateliers
 * [Filière coton](https://github.com/etalab/HackFrancophonie/wiki/Atelier-Fili%C3%A8re-Coton)
 * [Cartographie des écoles] (https://github.com/etalab/HackFrancophonie/wiki/Nos-%C3%89coles,-Nos-Donn%C3%A9es)
 * [Transparence des élections] (https://github.com/etalab/HackFrancophonie/wiki/Transparence-des-%C3%A9lections)
-* [Cartographie des lignes urbaines de bus](https://github.com/etalab/HackFrancophonie/wiki/Cartographie-des-lignes-urbaines-de-bus)
+* [[Cartographie des lignes urbaines de bus]]
 
 [Données classées par pays](https://github.com/etalab/HackFrancophonie/wiki/Liste-des-pays)
 * [[Bénin]]
