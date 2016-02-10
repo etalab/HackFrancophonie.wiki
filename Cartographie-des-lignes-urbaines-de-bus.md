@@ -1,5 +1,5 @@
 ## Description
-L'idée de départ repose sur un projet existant de [plan interactif du réseau des lignes de bus à Managua (Nicaragua)](http://rutas.mapanica.net/) réalisé à partir de données OpenStreetMap, et aurait pour but de reproduire une telle plateforme (dont [le code source](https://github.com/xamanu/mapanica-rutas) est distribué sous licence libre) pour une ou plusieurs villes francophones d'Afrique.
+L'idée de départ repose sur un projet existant de [plan interactif du réseau des lignes de bus à Managua (Nicaragua)](http://rutas.mapanica.net/) réalisé par [HOT](www.hotosm.org) avec [la communauté OpenStreetMap](https://www.facebook.com/mapanica). Le but est de reproduire une telle plateforme (dont [le code source](https://github.com/xamanu/mapanica-rutas) est distribué sous licence libre) pour une ou plusieurs villes francophones d'Afrique.
 
 ## L'exemple d'Antananarivo (Madagascar)
 
@@ -11,11 +11,18 @@ Antananarivo possède un système de transports en commun similaire à celui de 
 
 ## Objectif
 
-L'objectif est d'arriver à la fin de la journée à un pilote fonctionnel pour une ville. **Un tel projet aurait une réelle utilité dans de nombreuses capitales francophones autres qu'Antananarivo, mais ce sont les participants à cette journée qui auront à en décider.** L'idée étant d'impliquer aussi les acteurs publics présents pour éventuellement libérer des données transport sur OSM, essaimer ces initiatives et pérenniser le projet.
+L'objectif est d'arriver à la fin de la journée à un pilote fonctionnel d'application web mettant à disposition un plan interactif du réseau de transport urbain pour une capitale d'Afrique francophone.
+**Un tel projet aurait une réelle utilité dans de nombreuses villes autres qu'Antananarivo, mais ce sont les participants à cette journée qui auront à en décider.**
+L'idée étant bien évidemment d'impliquer autant que possible les acteurs publics présents pour éventuellement libérer des données transport sur OSM, essaimer ces initiatives et pérenniser le projet.
+Les pays représentés lors de la journée #Hackfrancophonie sont : Burkina Faso, Côte d’Ivoire, Haïti, Ile Maurice, Mali, Sénégal.
 
 ## Plan papier
 
 Au-delà de la plateforme en ligne, dont l'utilité serait multiple, le plan papier reste sans nul doute le moyen le plus simple et abordable pour démocratiser l'information et la mettre entre toutes les mains de la population et des usagés de ces bus.
 L'initiative de MapaNica pour Managua est parvenue à [lever les fonds nécessaires](http://support.mapanica.net/index.html) à la publication d'[un plan papier](http://rutas.mapanica.net/mapa/) qui a été [distribué avec succès](http://blog.mapanica.net/la-primera-entrega-de-mapas-fotos/). Voilà un exemple à suivre !
 
-![Distribution du plan (Managua)](http://blog.mapanica.net/wp-content/uploads/2016/02/IMG_4782.jpg)
+![La distribution du plan (Managua)](http://blog.mapanica.net/wp-content/uploads/2016/02/IMG_4782.jpg)
+
+![La découverte du plan (Managua)](http://blog.mapanica.net/wp-content/uploads/2016/02/IMG_4732.jpg)
+
+![La découverte du plan (Managua)](http://blog.mapanica.net/wp-content/uploads/2016/02/IMG_4781.jpg)
