@@ -9,11 +9,11 @@ Antananarivo possède un système de transports en commun similaire à celui de 
 
 ![](https://c2.staticflickr.com/6/5656/21234065725_c52b107857_h.jpg)
 
-** Objectif
+## Objectif
 
 L'objectif est d'arriver à la fin de la journée à un pilote fonctionnel pour une ville. **Un tel projet aurait une réelle utilité dans de nombreuses capitales francophones autres qu'Antananarivo, mais ce sont les participants à cette journée qui auront à en décider.** L'idée étant d'impliquer aussi les acteurs publics présents pour éventuellement libérer des données transport sur OSM, essaimer ces initiatives et pérenniser le projet.
 
-** Plan papier
+## Plan papier
 
 Au-delà de la plateforme en ligne, dont l'utilité serait multiple, le plan papier reste sans nul doute le moyen le plus simple et abordable pour démocratiser l'information et la mettre entre toutes les mains de la population et des usagés de ces bus.
 L'initiative de MapaNica pour Managua est parvenue à [lever les fonds nécessaires](http://support.mapanica.net/index.html) à la publication d'[un plan papier](http://rutas.mapanica.net/mapa/) qui a été [distribué avec succès](http://blog.mapanica.net/la-primera-entrega-de-mapas-fotos/). Voilà un exemple à suivre !
