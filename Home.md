@@ -1,7 +1,8 @@
 ## **Bienvenue sur le wiki HackFrancophonie !**
 
 Ce wiki sert a proposer des ateliers et à identifier et documenter les jeux de données utiles pour l'open data camp [HackFrancophonie](https://www.eventbrite.fr/e/billets-hackfrancophonie-20421875379).
-Nous recherchons en priorité des données copncernant les pays suivants : [[Bénin]], [[Burkina Faso]], [[Côte d'Ivoire]], [[Haïti]], [[Ile Maurice]], [[Mali]], [[Sénégal]] car des membres des gouvernements et de la société civile de ces pays participeront à #HackFrancophonie. 
+
+Nous recherchons en priorité des données concernant les pays suivants : [[Bénin]], [[Burkina Faso]], [[Côte d'Ivoire]], [[Haïti]], [[Ile Maurice]], [[Mali]], [[Sénégal]] car des membres des gouvernements et de la société civile de ces pays participeront à #HackFrancophonie. 
 
 Voici le guide pour ajouter une page :
 
