@@ -1,6 +1,6 @@
 Hack Francophonie est un événement ouvert aux porteurs de projets. Editez directement la page pour rajouter des idées d'ateliers potentiels : 
-* [[Filière coton]]
-* [[Cartographie des écoles]]
+* [Filière coton](https://github.com/etalab/HackFrancophonie/wiki/Atelier-Fili%C3%A8re-Coton)
+* [Cartographie des écoles](https://github.com/etalab/HackFrancophonie/wiki/Nos-%C3%89coles,-Nos-Donn%C3%A9es)
 * [[Transparence des élections]]
 * [[Cartographie des lignes urbaines de bus]]
 * ....
