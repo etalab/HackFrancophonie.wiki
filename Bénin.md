@@ -8,4 +8,4 @@ Données [Open Data for Africa](http://benin.opendataforafrica.org/)
 
 Contours géographiques extraits d'OSM
 
-[Jurisprudence de la Cour de cassation du Bénin 1962-2008](https://github.com/regardscitoyens/formation-burkina-novembre-2015/raw/master/juriscrapper/http-www-juricaf-org-recherche-facet-pays-3ab-c3-a9nin/data.csv)
+[Jurisprudence de la Cour de cassation du Bénin 1962-2008](https://github.com/regardscitoyens/formation-burkina-novembre-2015/raw/master/juriscraper/http-www-juricaf-org-recherche-facet-pays-3ab-c3-a9nin/data.csv)
