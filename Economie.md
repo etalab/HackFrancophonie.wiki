@@ -6,3 +6,4 @@
 * [[Commerce du coton au Sénégal 1996-2012]]
 * [[Commerce d'étain au Sénégal 1996-2012]]
 * [[Commerce des animaux vivants au Sénégal 1996 2012]]
+* [[Répertoire des entreprises enregistrées à la Chambre de commerce et d'industrie du Bénin]]
