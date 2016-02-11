@@ -12,4 +12,4 @@
 | Couverture spatiale | Province |
 | Variables | Province, Population |
 | Réutilisation | N.C. |
-| Thème | [[Société]] |
+| Thème | [[Population]] |
