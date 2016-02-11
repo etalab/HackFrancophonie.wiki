@@ -7,3 +7,5 @@ Données [Open Data for Africa](http://benin.opendataforafrica.org/)
 [[Budget général de l'Etat du Bénin 2013 2016]] (fichiers pdf)
 
 Contours géographiques extraits d'OSM
+
+[Jurisprudence de la Cour de cassation du Bénin](https://github.com/regardscitoyens/formation-burkina-novembre-2015/raw/master/juriscrapper/http-www-juricaf-org-recherche-facet-pays-3ab-c3-a9nin/data.csv)
