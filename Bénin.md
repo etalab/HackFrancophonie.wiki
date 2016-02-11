@@ -4,6 +4,6 @@ Données [Open Data for Africa](http://benin.opendataforafrica.org/)
 
 Liste des entreprises (fichiers pdf) [CCI](http://www.ccibenin.org/index.php/repertoire-entreprises.html)
 
-Budgets (fichiers pdf) : http://www.budget.finances.gouv.bj/index.php?id=21 
+[[Budget général de l'Etat du Bénin 2013 2016]] (fichiers pdf)
 
 Contours géographiques extraits d'OSM
