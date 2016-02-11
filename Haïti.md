@@ -1,5 +1,5 @@
 Le site [Haïti Data](http://haitidata.org/) dispose de très bonnes données géographiques comme :
 
-[[Géolocalisation des abris d'urgence à Haïti]]
+* [[Géolocalisation des abris d'urgence à Haïti]]
 
-[Jurisprudence de la Cour suprême d'Haïti 1999-2006](http://www.juricaf.org/recherche/+/facet_pays%3AHa%C3%AFti) 
+* [Jurisprudence de la Cour suprême d'Haïti 1999-2006](http://www.juricaf.org/recherche/+/facet_pays%3AHa%C3%AFti) 
