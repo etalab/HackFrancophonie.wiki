@@ -1,7 +1,7 @@
 | Paramètre | Spécification |
 |----|----|
 | Description | Ce répertoire liste les entreprises béninoises enregistrées à la Chambre de commerce et d'industrie du Bénin |
-| Lien du téléchargement | ttp://www.ccibenin.org/index.php/repertoire-entreprises.html |
+| Lien du téléchargement | http://www.ccibenin.org/index.php/repertoire-entreprises.html |
 | Producteur | Chambre de commerce et d'industrie du Bénin, [[Bénin]] |
 | Licence | N.C. | 
 | Format  | PDF |
