@@ -2,7 +2,7 @@
 | Paramètre | Spécification |
 |----|----|
 | Description | Ce jeu de données rassemble les décisions de justice de la Cour de cassation et de la Cour constitutionnelle du Burkina Faso. Regards citoyens a réalisé un scrapping des données Juricaf.org concernant le Burkina Faso  |
-| Lien du téléchargement | https://raw.githubusercontent.com/regardscitoyens/formation-burkina-novembre-2015/master/juriscrapper/http-www-juricaf-org-recherche-facet-pays-3aburkina-faso/data.csv |
+| Lien du téléchargement | https://raw.githubusercontent.com/regardscitoyens/formation-burkina-novembre-2015/master/juriscraper/http-www-juricaf-org-recherche-facet-pays-3aburkina-faso/data.csv |
 | Producteur | Juricaf.org & Cour de cassation et de la Cour constitutionnelle du Burkina Faso |
 | Licence | N.C. | 
 | Format  | CSV |
