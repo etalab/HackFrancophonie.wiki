@@ -11,5 +11,5 @@
 | Granularité | Bureau de vote |
 | Couverture spatiale | Village |
 | Variables | Secteur/Village, Emplacement, Bureaux de vote, Inscrits |
-| Réutilisation | [Dataviz](https://github.com/regardscitoyens/formation-burkina-novembre-2015/tree/master/dataviz/provinces_burkina/provinces_inscrits) |
+| Réutilisation | [Dataviz](https://popeye.cartodb.com/viz/8c739bde-93ce-11e5-8a2c-0ef7f98ade21/public_map) |
 | Thème | [[Démocratie]] |
