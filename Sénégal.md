@@ -21,6 +21,8 @@
 
 [Données Open Data for Africa](http://senegal.opendataforafrica.org/data#menu=topic)
 
+[Jurisprudence de la Cour suprême et de la Cour de cassation du Sénégal 1993-2014](http://www.juricaf.org/recherche/+/facet_pays%3AS%C3%A9n%C3%A9gal)
+
 [Données de l'Agence nationale de la statistique et de la démographie](http://www.ansd.sn/)
 
 [Données géomatiques](http://www.georep.gouv.sn:8080/geoportal/catalog/search/browse/browse.page)
