@@ -11,4 +11,4 @@
 | Couverture spatiale | Pays, [[Sénégal]] |
 | Variables | Code région, Région, Département, Communes, Arrondissements, Communes d'arrondissement, Commune rurales |
 | Réutilisation | N.C. |
-| Thème | [[Société]] |
+| Thème | [[Cartographie]] |
