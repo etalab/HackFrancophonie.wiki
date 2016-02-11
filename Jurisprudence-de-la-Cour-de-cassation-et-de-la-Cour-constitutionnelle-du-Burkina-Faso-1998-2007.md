@@ -11,5 +11,5 @@
 | Granularité | Degré de précision du jeu de données|
 | Couverture spatiale | Type de zone couverte : ville, pays, région, nom de la zone concernée |
 | Variables | Liste des variables |
-| Réutilisation | Exemple de réutilisation |
+| Réutilisation | [[Justice]] |
 | Thème | [[Thème du jeu de donnée]] |
