@@ -1,0 +1,1 @@
+* [[Jurisprudence de la Cour de cassation et de la Cour constitutionnelle du Burkina Faso 1998-2007]]
