@@ -36,4 +36,4 @@
 * Banque Mondiale
 * GODAN (Global Open Data for Agriculture and Nutrition)
 * IFC
-* OGP
+* Partneriat pour un gouvernement ouvert (PGO) / Open Government Partnership (OGP)
