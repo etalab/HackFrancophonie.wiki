@@ -1,3 +1,3 @@
-* [Urbacongo, données urbaine de 6 villes de RDC](https://github.com/etalab/HackFrancophonie/wiki/Urbacongo)
+* [Urbacongo, données urbaines de 6 villes de RDC](https://github.com/etalab/HackFrancophonie/wiki/Urbacongo)
 * [Fichier SPH des provinces du Burkina Faso](https://github.com/regardscitoyens/formation-burkina-novembre-2015/tree/master/dataviz/provinces_burkina)
 * [Découpage administratif du Sénégal](https://github.com/etalab/HackFrancophonie/wiki/D%C3%A9coupage-Administratif-du-S%C3%A9n%C3%A9gal)
