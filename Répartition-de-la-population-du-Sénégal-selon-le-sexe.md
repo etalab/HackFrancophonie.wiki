@@ -11,4 +11,4 @@
 | Couverture spatiale | Pays, [[Sénégal]] |
 | Variables | Années, Population totale, Hommes, Femmes |
 | Réutilisation | [Visualisation](http://data.okfn.org/data/senegalouvert/Population-Senegal) |
-| Thème | [[Société]] |
+| Thème | [[Population]] |
