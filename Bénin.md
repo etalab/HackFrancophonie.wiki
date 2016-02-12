@@ -7,3 +7,4 @@
 - [[Budget général de l'Etat du Bénin 2013 2016]] (fichiers pdf)
 - Contours géographiques extraits d'OSM
 - [Jurisprudence de la Cour de cassation du Bénin 1962-2008](https://github.com/regardscitoyens/formation-burkina-novembre-2015/raw/master/juriscraper/http-www-juricaf-org-recherche-facet-pays-3ab-c3-a9nin/data.csv)
+- [Limite des communes](https://github.com/etalab/HackFrancophonie/tree/master/data/sparql_wikidata)
