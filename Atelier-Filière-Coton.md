@@ -5,6 +5,7 @@
 Cet atelier, proposé par ..., propose d'explorer comment les données ouvertes peuvent aider à renforcer et pérenniser la filière coton dans le pays tout en assurant un développement durable.
 
 L'analyse de la problématique poura prendre en compte : 
+
 1) les ressources en eau au Burkina Faso et les effets du changement climatique
 
  2) l'augmentation potentielle de la production de coton, compte tenu du cout des moyens d'irrigation et de l'accès aux ressources en eau
