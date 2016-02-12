@@ -1,4 +1,4 @@
-- Données de la [Banque Mondiale](http://www.google.fr/url?sa=t&rct=j&q=&esrc=s&source=web&cd=2&cad=rja&uact=8&ved=0ahUKEwijrLXr--DKAhXCKw8KHfMlBXgQFggrMAE&url=http%3A%2F%2Fdata.worldbank.org%2Fcountry%2Fbenin&usg=AFQjCNFOaA3211UAVL4HwldJyGjRZ5Vq2Q)
+- Données de la [Banque Mondiale](http://data.worldbank.org/country/benin)
 - Données [Open Data for Africa](http://benin.opendataforafrica.org/) 
 - [[Répertoire des entreprises enregistrées à la Chambre de commerce et d'industrie du Bénin]] (fichiers pdf)
     - Les fichiers convertis au format csv avec le logiciel [Tabula](http://tabula.technology/) sont dans le répertoire  [etalab/HackFrancophonie/data/ccib](https://github.com/etalab/HackFrancophonie/tree/master/data/ccib)
