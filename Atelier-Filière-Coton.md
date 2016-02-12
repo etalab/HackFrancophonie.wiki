@@ -4,7 +4,7 @@
 
 Cet atelier, proposé par ..., propose d'explorer comment les données ouvertes peuvent aider à renforcer et pérenniser la filière coton dans le pays tout en assurant un développement durable.
 
-L'analyse de la problématique poura prendre en compte : 1) les ressources en eau au Burkina Faso et les effets du changement climatique, 2) l'augmentation potentielle de la production de coton, compte tenu du cout des moyens d'irrigation et de l'accès aux ressources en eau, et 3) l'analyse socio-économique d'un coton-culteur, en considérant également les différentes techniques d'irrigation et de gestion des eaux pour les cultures de rotation et les saisons sèches.
+L'analyse de la problématique poura prendre en compte : 1) les ressources en eau au Burkina Faso et les effets du changement climatique, 2) l'augmentation potentielle de la production de coton, compte tenu du cout des moyens d'irrigation et de l'accès aux ressources en eau, 3) l'analyse socio-économique d'un coton-culteur, en considérant également les différentes techniques d'irrigation et de gestion des eaux pour les cultures de rotation et les saisons sèches et 4) la pertinence de l'utilisation de ' sensors' pour faciliter l' agriculture de precision sur les coton-culteurs.
 
 ## Données et ressources
 * Carte des petits barrages
@@ -12,6 +12,9 @@ L'analyse de la problématique poura prendre en compte : 1) les ressources en ea
 * Carte des champs de coton
 * Données économiques et démographiques sur les coton-culteurs
 * Données météorologiques et climatiques pour le Burkina Faso
+* Imagerie satellite (etat biomasse, hydration des sols, infestations, etc.)
+* Donnes agricoles organisations internationales (FAO, Banque Mondiale, IFAD etc)
+* Donnees import-export sur le marche du coton (OACI, Homologa, etc.)
 * [Chiffres exportation Burkina](http://atlas.media.mit.edu/en/profile/country/bfa/#Exports)
 * [IRD, Why an Atlas of Lakes and Reservoirs in Burkina Faso?, 2007](http://www.ird.fr/informatique-scientifique/documents/fasomab/AfricaGIS_Cecchi_IRD.pdf)
 
