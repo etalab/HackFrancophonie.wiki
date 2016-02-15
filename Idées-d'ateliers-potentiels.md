@@ -3,5 +3,5 @@ Hack Francophonie est un événement ouvert aux porteurs de projets. Editez dire
 * [Cartographie des écoles](https://github.com/etalab/HackFrancophonie/wiki/Nos-%C3%89coles,-Nos-Donn%C3%A9es)
 * [[Transparence des élections]]
 * [[Cartographie des lignes urbaines de bus]]
-* Ce que Wikipedia dit des pays francophones 
+* Ce que WikiData dit des pays francophones 
 * ....
