@@ -1,4 +1,4 @@
-Contact : [e-mail](mailto:johan.richer@gmail.com) | [Skype](skype:johan.richer?add)
+Contact : [e-mail](mailto:johan.richer@gmail.com) | Skype : johan.richer
 
 ***
 
