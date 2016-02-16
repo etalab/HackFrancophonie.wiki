@@ -1,3 +1,7 @@
+Contact : [e-mail](mailto:johan.richer@gmail.com) | [Skype](skype:johan.richer?add)
+
+***
+
 ## Description
 L'idée de départ repose sur un projet existant de [plan interactif du réseau des lignes de bus à Managua (Nicaragua)](http://rutas.mapanica.net/) réalisé par [HOT](www.hotosm.org) avec [la communauté OpenStreetMap](https://www.facebook.com/mapanica). Le but est de reproduire une telle plateforme (dont [le code source](https://github.com/xamanu/mapanica-rutas) est distribué sous licence libre) pour une ou plusieurs villes francophones d'Afrique.
 
