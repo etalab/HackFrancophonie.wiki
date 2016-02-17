@@ -1,6 +1,6 @@
 ## Description
 
-(à affiner) Plus d'un quart de la population vit de la production de coton au Burkina Faso. La filière joue un rôle social et économique très important pour le pays, mais dans le même temps, pose des questions en terme de développement durable, sur la bonne gestion des sols, l'utilisation des ressources en eau, et son impact économique à long terme.
+Plus d'un quart de la population vit de la production de coton au Burkina Faso. La filière joue un rôle social et économique très important pour le pays, mais dans le même temps, pose des questions en terme de développement durable, sur la bonne gestion des sols, l'utilisation des ressources en eau, et son impact économique à long terme.
 
 Cet atelier, proposé par ..., propose d'explorer comment les données ouvertes peuvent aider à renforcer et pérenniser la filière coton dans le pays tout en assurant un développement durable.
 
@@ -27,6 +27,6 @@ L'analyse de la problématique poura prendre en compte :
 * [IRD, Why an Atlas of Lakes and Reservoirs in Burkina Faso?, 2007](http://www.ird.fr/informatique-scientifique/documents/fasomab/AfricaGIS_Cecchi_IRD.pdf)
 
 ## Participants
-* IFC (International Finance Corporation)
+* IFC (International Finance Corporation, Société financière internationale)
 * GODAN (Global Open Data for Agriculture and Nutrition)
-* ...
+* Burkina Open Data Initiative
