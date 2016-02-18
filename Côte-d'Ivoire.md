@@ -13,4 +13,6 @@ Données [Open Data for Africa](http://cotedivoire.opendataforafrica.org/) sur l
 [Aménagement des conditions d’accès des pme aux marches publics en Côte d'Ivoire](http://www.budget.gouv.ci/sites/default/files/publications/echos-des-marches.pdf)
 
 
-[Nouveau code minier] (http://industrie.gouv.ci/app/webroot/js/tinymce/tinymce/plugins/responsivefilemanager/source/fichier/NOUVEAU%20CODE%20MINIER.pdf)
+[Nouveau code minier en Côte d'Ivoire] (http://industrie.gouv.ci/app/webroot/js/tinymce/tinymce/plugins/responsivefilemanager/source/fichier/NOUVEAU%20CODE%20MINIER.pdf)
+
+
