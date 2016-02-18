@@ -3,5 +3,5 @@
 * [Découpage administratif du Sénégal](https://github.com/etalab/HackFrancophonie/wiki/D%C3%A9coupage-Administratif-du-S%C3%A9n%C3%A9gal)
 * [[Géolocalisation des abris d'urgence à Haïti]]
 * [Limite des communes du Bénin](https://github.com/etalab/HackFrancophonie/tree/master/data/sparql_wikidata)
-[Cartographie des lignes urbaines de bus](https://github.com/etalab/HackFrancophonie/wiki/Cartographie-des-lignes-urbaines-de-bus)
+* [Cartographie des lignes urbaines de bus](https://github.com/etalab/HackFrancophonie/wiki/Cartographie-des-lignes-urbaines-de-bus)
 * [Cartographie du Senegal](http://www.basegeo.gouv.sn/-Telechargez-les-donnees-.html)
