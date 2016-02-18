@@ -4,5 +4,5 @@ Hack Francophonie est un événement ouvert aux porteurs de projets. Editez dire
 * [[Transparence des élections]]
 * [[Cartographie des lignes urbaines de bus]]
 * Ce que WikiData dit des pays francophones 
-* ....
+* [[Haiti: Conditions de Vie des Ménages Après Séisme]]
 
