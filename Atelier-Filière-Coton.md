@@ -28,6 +28,33 @@ L'analyse de la problématique pourra prendre en compte divers thematiques et pe
 * [Chiffres exportation Burkina](http://atlas.media.mit.edu/en/profile/country/bfa/#Exports)
 * [IRD, Why an Atlas of Lakes and Reservoirs in Burkina Faso?, 2007](http://www.ird.fr/informatique-scientifique/documents/fasomab/AfricaGIS_Cecchi_IRD.pdf)
 
+Ressources fournies par SFI: 
+
+| SIGLE | NAME | EXT DOC | Website | E-mail
+| ------------- | ------------- | ------------- |------------- |------------- |
+| AITB | Association des Ingénieurs et Techniciens du BURKINA |  |  | 
+| BMGF | Fondation Bill et Melinda Gates |  |  | 
+| CCEPA | Cadre de Concertation des ONG et associations dans le domaine de l’eau potable et assainissement |  |  | 
+| CNBB | Comité National des Barrages du Burkina |  |  | 
+| CNEau | Conseil National de l’Eau |  |  | 
+| CNID | Comité National de l’Irrigation et du Drainage |  |  | 
+| CSLP | Cadre Stratégique de Lutte contre la Pauvreté |  |  | 
+| CSRLP | Cadre Stratégique Régional de Lutte contre la Pauvreté |  |  | 
+| DADI | Direction des Aménagements et du Développement de l’Irrigation |  |  | 
+| DIPAC | Développement de l’Irrigation Privée et Activités Connexes |  |  | 
+| FAO | Organisation des Nations Unies pour l’Alimentation et l’Agriculture |  |  | 
+| GIRE | Gestion Intégrée des Ressources en Eau |  |  | 
+| INERA | Institut National de l’Environnement et de la Recherche Agricole |  |  | 
+| IWMI | IInstitut International de Gestion de l’Eau |  |  | 
+| JPA | Jardin Potager Africain | YES |  | 
+| MAHRH | Ministère de l’Agriculture, de l’Hydraulique et des Ressources Halieutiques |  |  | 
+| PAFASP | PROGRAMME D’APPUI AUX FILIIERES AGRO-SYLVO-PASTORALES |  | www.pafasp.org | pafasp@fasonet.org
+| PAGIRE | Plan d’Action pour la Gestion Intégrée des Ressources en Eau |  |  | 
+| PA-SISA | Plan d’Actions Système d’Information sur la Sécurité Alimentaire |  |  | 
+| PNE | Partenariat National de l’Eau |  |  | 
+| PPIV | Programme de Développement de la Petite Irrigation Villageoise |  |  | 
+| SNDDAI | Stratégie Nationale de Développement Durable de l’Agriculture Irriguée |  |  | 
+
 ## Participants
 * IFC (International Finance Corporation, Société financière internationale)
 * GODAN (Global Open Data for Agriculture and Nutrition)
