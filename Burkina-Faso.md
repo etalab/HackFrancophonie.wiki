@@ -7,5 +7,7 @@ Données du portail [Open Data Burkina](http://data.gov.bf/)
 * [Tableaux des Opérations Financières de l'Etat (TOFE) du Burkina Faso 2007-2012](https://github.com/regardscitoyens/formation-burkina-novembre-2015/tree/master/tofe/csv)
 * [Fichier SPH des provinces du Burkina Faso](https://github.com/regardscitoyens/formation-burkina-novembre-2015/tree/master/dataviz/provinces_burkina)
 
-* [Enquéte ménages du Burkina Faso](http://www.stats4dev.com/data/MICS%20Burkina%20Faso%202006%20-%20Households%20(HH)%20UNICEF.csv)
+* [Enquéte ménages du Burkina Faso](http://www.stats4dev.com/data/MICS%20Burkina%20Faso%202006%20-%20Households%20(HH)%20UNICEF.csv) format CSV
+[Enquête ménage Côte d'Ivoire](http://www.stats4dev.com/data/Burkina%20Faso%202006%20MICS_Datasets.zip) ZIP
+
 * [Enquéte ménage](http://www.stats4dev.com/data/MICS%20Burkina%20Faso%202006%20-%20Households%20(HH)%20UNICEF.csv)  
