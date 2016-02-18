@@ -5,5 +5,5 @@
 * [[Inscrits par bureaux de vote au Burkina Faso 2015]]
 * [Tableaux des Opérations Financières de l'Etat (TOFE) du Burkina Faso 2007-2012](https://github.com/regardscitoyens/formation-burkina-novembre-2015/tree/master/tofe/csv)
 * [[Budget général de l'Etat du Bénin 2013 2016]]
-* [Données sur les elections 1959 - 2014](http://statsmauritius.govmu.org/English/Documents/Historical%20Series/Election/HS_Election_Feb16.xls)
-* [Données sur les elections legislatives - Bureu du Commissaire Electoral 1948 - 2014](http://electoral.govmu.org/English/electionresult/nasselec/Pages/default.aspx)
+* [Données sur les elections 1959 - 2014 Ile Maurice](http://statsmauritius.govmu.org/English/Documents/Historical%20Series/Election/HS_Election_Feb16.xls)
+* [Données sur les elections legislatives - Bureu du Commissaire Electoral 1948 - 2014 Ile Maurice](http://electoral.govmu.org/English/electionresult/nasselec/Pages/default.aspx)
