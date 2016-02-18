@@ -28,6 +28,18 @@ L'analyse de la problématique pourra prendre en compte divers thematiques et pe
 * [Chiffres exportation Burkina](http://atlas.media.mit.edu/en/profile/country/bfa/#Exports)
 * [IRD, Why an Atlas of Lakes and Reservoirs in Burkina Faso?, 2007](http://www.ird.fr/informatique-scientifique/documents/fasomab/AfricaGIS_Cecchi_IRD.pdf)
 
+Ressources fournies par GODAN:
+
+Samp'e if available and free datasets:
+* CGIAR - Consortium for Spatial Information - http://www.cgiar-csi.org/data
+* CCAFS - Climate Change, Agriculture and Food Security (also used by CTA during the AgriHack in Durban) - http://www.ccafs-climate.org/data/
+* FAO - Data on productions, prices, emissions, agriculture, trade, investment, food balances, inputs, etc. - http://faostat3.fao.org/home/E
+* World Bank Open Data Catalogue - The World Bank's Open Data initiative is intended to provide all users with access to World Bank data, according to the Open Data Terms of Use. The data catalog is a listing of available World Bank datasets, including databases, pre-formatted tables, reports, and other resources - http://datacatalog.worldbank.org/?Topics=Agriculture-and-Rural-Development
+
+Paid-for applications: 
+* eLeaf - Cropscan (a data analysis application as an added value service) - http://www.eleaf.com/products-showcase-cropscan
+* Esri - Precision Agriculture (Esri does analysis on a numerous of topics and sectors; one of them is agriculture, where they use their online platform ArcGIS Online (not free) to do rich data analysis; they have used USDA datasets) - http://www.esri.com/industries/agriculture/precision-agriculture
+
 Ressources fournies par SFI: 
 
 | SIGLE | NAME | EXT DOC | Website | E-mail
