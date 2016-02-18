@@ -8,3 +8,6 @@
 * [[Commerce des animaux vivants au Sénégal 1996 2012]]
 * [[Répertoire des entreprises enregistrées à la Chambre de commerce et d'industrie du Bénin]]
 * [Statistiques nationales du commerce extérieur de la France 2013-2015](https://www.data.gouv.fr/fr/datasets/statistiques-nationales-du-commerce-exterieur/)
+
+* [Enquéte ménages du Burkina Faso](http://www.stats4dev.com/data/MICS%20Burkina%20Faso%202006%20-%20Households%20(HH)%20UNICEF.csv)
+* [Enquéte ménage](http://www.stats4dev.com/data/MICS%20Burkina%20Faso%202006%20-%20Households%20(HH)%20UNICEF.csv)
