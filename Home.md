@@ -10,3 +10,5 @@ Voici le guide pour ajouter une page :
 4. Sauvegarder la page en cliquant sur **Save Page**.
 
 Nous recherchons en priorité des données ouvertes concernant les pays suivants : [[Bénin]], [[Burkina Faso]], [[Côte d'Ivoire]], [[Haïti]], [[Ile Maurice]], [[Mali]], [[Sénégal]] car des membres des gouvernements et de la société civile de ces pays participeront à #HackFrancophonie. 
+
+Pour les restitutions du HackFrancophonie, utilisez les présentations types disponibles sur [[Format de la restitution]]
