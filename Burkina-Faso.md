@@ -8,4 +8,4 @@ Données du portail [Open Data Burkina](http://data.gov.bf/)
 * [Fichier SPH des provinces du Burkina Faso](https://github.com/regardscitoyens/formation-burkina-novembre-2015/tree/master/dataviz/provinces_burkina)
 
 * [Enquéte ménages du Burkina Faso](http://www.stats4dev.com/data/MICS%20Burkina%20Faso%202006%20-%20Households%20(HH)%20UNICEF.csv)
-* http://www.stats4dev.com/data/MICS%20Burkina%20Faso%202006%20-%20Households%20(HH)%20UNICEF.csv  
+* [Enquéte ménage](http://www.stats4dev.com/data/MICS%20Burkina%20Faso%202006%20-%20Households%20(HH)%20UNICEF.csv)  
