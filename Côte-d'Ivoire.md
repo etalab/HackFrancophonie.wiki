@@ -15,4 +15,5 @@ Données [Open Data for Africa](http://cotedivoire.opendataforafrica.org/) sur l
 
 [Nouveau code minier en Côte d'Ivoire] (http://industrie.gouv.ci/app/webroot/js/tinymce/tinymce/plugins/responsivefilemanager/source/fichier/NOUVEAU%20CODE%20MINIER.pdf)
 
+[Enquête ménage Côte d'Ivoire](http://www.stats4dev.com/data/Cote%20d'Ivoire%202006%20MICS_Datasets.zip)
 
