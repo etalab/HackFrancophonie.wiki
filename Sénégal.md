@@ -33,3 +33,4 @@
 [Données Banque Mondiale](http://data.worldbank.org/country/senegal)
 * [Statistiques sur l'éducation au Sénégal 1960-2011](https://github.com/etalab/HackFrancophonie/wiki/Education-au-S%C3%A9n%C3%A9gal)
 
+* Donnees cartographiques
