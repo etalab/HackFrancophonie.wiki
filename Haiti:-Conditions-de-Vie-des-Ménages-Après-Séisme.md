@@ -1,4 +1,4 @@
-) est un projet réalisé par l'Institut Haïtien de Statistique et d'Informatique (IHSI) avec l´appui financier et technique de la Banque Mondiale (BM) et du laboratoire de recherche français « Développement, Institutions et Mondialisation » (DIAL) de l´Institut de Recherche pour le Développement (IRD).
+ est un projet réalisé par l'Institut Haïtien de Statistique et d'Informatique (IHSI) avec l´appui financier et technique de la Banque Mondiale (BM) et du laboratoire de recherche français « Développement, Institutions et Mondialisation » (DIAL) de l´Institut de Recherche pour le Développement (IRD).
 
 Les deux objectifs majeurs de cette enquête sont d' évaluer l´impact du séisme du 12 janvier 2010 sur les conditions de vie, deux ans et demi s après la survenue de celui-ci, et de dresser un portrait actualisé des conditions de vie des individus et des ménages, y compris des situations de pauvreté.
 
