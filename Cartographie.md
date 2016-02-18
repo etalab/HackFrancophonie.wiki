@@ -4,4 +4,4 @@
 * [[Géolocalisation des abris d'urgence à Haïti]]
 * [Limite des communes du Bénin](https://github.com/etalab/HackFrancophonie/tree/master/data/sparql_wikidata)
 [Cartographie des lignes urbaines de bus](https://github.com/etalab/HackFrancophonie/wiki/Cartographie-des-lignes-urbaines-de-bus)
-* [Cartographie du Senegal] (:http://www.basegeo.gouv.sn/-Telechargez-les-donnees-.html)
+* [Cartographie du Senegal](:http://www.basegeo.gouv.sn/-Telechargez-les-donnees-.html)
