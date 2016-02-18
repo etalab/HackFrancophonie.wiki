@@ -7,3 +7,4 @@ Des données fiables ont été collectées sur le logement, les caractéristique
 Ces données permettront également, dans les domaines couverts par l´enquête, de :
 •	mesurer les progrès réalisés en regard des Objectifs du Millénaire pour le Développement (OMD) ;
 •	mettre à jour les autres indicateurs économiques et sociaux utilisés dans la formulation des politiques publiques visant à améliorer les conditions de vie de la population.
+
