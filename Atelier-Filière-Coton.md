@@ -1,18 +1,20 @@
 ## Description
 
-Plus d'un quart de la population vit de la production de coton au Burkina Faso. La filière joue un rôle social et économique très important pour le pays, mais dans le même temps, pose des questions en terme de développement durable, sur la bonne gestion des sols, l'utilisation des ressources en eau, et son impact économique à long terme.
-
-Cet atelier, proposé par ..., propose d'explorer comment les données ouvertes peuvent aider à renforcer et pérenniser la filière coton dans le pays tout en assurant un développement durable.
-
-L'analyse de la problématique poura prendre en compte : 
-
-1) les ressources en eau au Burkina Faso et les effets du changement climatique
-
- 2) l'augmentation potentielle de la production de coton, compte tenu du cout des moyens d'irrigation et de l'accès aux ressources en eau
-
-3) l'analyse socio-économique d'un coton-culteur, en considérant également les différentes techniques d'irrigation et de gestion des eaux pour les cultures de rotation et les saisons sèches et
-
- 4) la pertinence de l'utilisation de ' sensors' pour faciliter l' agriculture de precision sur les coton-culteurs.
+Au Burkina Faso, plus d'un quart de la population vit de la production de “l’or blanc”: le coton. La filière joue un rôle social et économique très important pour le pays, or, les revenus des producteurs restent modestes.
+ 
+Cet atelier, proposé par la Societe financière internationale (SFI, membre du groupe Banque mondiale) propose d'explorer comment les données ouvertes peuvent aider à renforcer et pérenniser la filière coton dans le pays tout en assurant un développement durable.  Il s’inscrit dans le cadre d’un projet, actuellement en cours d’élaboration, ou le groupe Banque mondial apporterait son soutien aux producteurs de coton de la SOFITEX, pour une meilleure gestion de l’eau, et un accès a l’irrigation d’appoint.
+ 
+L'analyse de la problématique pourra prendre en compte divers thematiques et perspectives :
+ 
+1)   les ressources en eau au Burkina Faso et les effets du changement climatique (perspective d’utilisation durable des ressources)
+ 
+2)   l'augmentation potentielle de la production de coton par une meilleure gestion de l'eau agricole, grâce à des aménagements, à la mise en place de méthodes de rétention d'eau de pluie et de conservation des sols et à l'accès aux ressources en eau et équipements d'irrigation (perspective macro-économique)
+ 
+3)   l'analyse économique de la production de coton, en tenant compte des coûts et bénéfices générés par une meilleure gestion de l'eau et en incorporant également l'utilisation des parcelles pour les autres rotations et d'éventuelles cultures de saison sèche (perspective micro-économique / producteur)
+ 
+4)   l'accès aux guides techniques sur la culture du coton, diffusés par les sociétés de vulgarisation, notamment sur les thèmes des bonnes pratiques agricoles, de techniques conservatives des sols, de techniques de récolte des eaux de pluie et des techniques potentielles pour réaliser des irrigations d'appoint (question pratique de partage de données et savoir-faire)
+ 
+5)   la pertinence de l'utilisation de 'sensors' pour faciliter l'agriculture de précision chez les producteurs de coton, leur mise en place en stations régionales et la diffusion immédiate des résultats aux producteurs par les TIC pour les aider à décider des opérations culturales à mener aux dates clés : semis, protection, irrigation d'appoint, récoltes, etc. (question d’integration de technologies innovantes)
 
 ## Données et ressources
 * Carte des petits barrages
