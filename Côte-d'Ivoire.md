@@ -7,3 +7,10 @@ Données [Open Data for Africa](http://cotedivoire.opendataforafrica.org/) sur l
 [Résultats electoraux (fichiers pdf)](https://www.cei-ci.org/document.php) 
 
 [Jurisprudence de la Cour suprême de Côte d'Ivoire 2007](http://www.juricaf.org/recherche/+/facet_pays%3AC%C3%B4te_d%27Ivoire)
+
+[Découpage administratif de la Côte d'Ivoire ](http://www.abidjan.net/gouv/p.asp?id=13)
+
+[Aménagement des conditions d’accès des pme aux marches publics en Côte d'Ivoire](http://www.budget.gouv.ci/sites/default/files/publications/echos-des-marches.pdf)
+
+
+
