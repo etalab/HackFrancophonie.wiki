@@ -34,3 +34,4 @@
 * [Statistiques sur l'éducation au Sénégal 1960-2011](https://github.com/etalab/HackFrancophonie/wiki/Education-au-S%C3%A9n%C3%A9gal)
 
 * [Données du journal officiel du Sénégal : lois, décrets, arrêtés et les codes](http://www.jo.gouv.sn/)
+* [Données cartographique de référence du Sénégal inscription obligatoire : 200K, 50K, MNE 90m, 30m ](http://www.basegeo.gouv.sn/)
