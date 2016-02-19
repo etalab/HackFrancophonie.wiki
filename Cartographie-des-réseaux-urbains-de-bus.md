@@ -18,7 +18,6 @@ En revanche [les données disponibles sur OSM](http://www.openstreetmap.org/#map
 
 ## Initiatives existantes
 
-La solution à ce problème c'est l'information géographique libre pour tous : OpenStreetMap.
 A Ouagadougou au Burkina Faso, [la communauté OpenStreetMap a cartographié collaborativement toutes les lignes de bus de la ville](https://wiki.openstreetmap.org/wiki/FR:WikiProject_Burkina_Faso#Projets_en_cours_et_r.C3.A9alis.C3.A9s).
 
 ![](http://i.imgur.com/hCrYQyc.jpg)
