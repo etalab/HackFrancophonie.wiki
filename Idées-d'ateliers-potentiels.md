@@ -8,4 +8,4 @@ Hack Francophonie est un événement ouvert aux porteurs de projets. Editez dire
 * [[Transparence budget : crise Ebola]]
 * [[Education au mali : où investir ?]]
 * [[Prévention des crises agricoles]]
-
+* [[Les comptes rendu du conseil des ministres au Burkina Faso]]
