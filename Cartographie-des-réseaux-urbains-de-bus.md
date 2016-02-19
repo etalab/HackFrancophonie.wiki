@@ -48,3 +48,5 @@ C'est donc un projet simple et concret, qui s'inscrit dans la lignée d'initiati
 On a le code source de la plateforme de Managua mis à disposition par le développeur, on a des données qui peuvent être libérées en plus de celles disponibles, et des communautés OpenStreetMap très motivées sur le terrain.
 
 **Toutes les conditions sont réunies pour développer ensemble une plateforme pratique et accessible pour produire, améliorer et publier une carte du réseau des bus pour les grandes villes de toute la francophonie !**
+
+![](http://i.imgur.com/BMs5dxH.jpg)
