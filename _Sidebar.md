@@ -12,6 +12,7 @@ Ateliers
 * [Transparence des élections] (https://github.com/etalab/HackFrancophonie/wiki/Transparence-des-%C3%A9lections)
 * [[Cartographie des lignes urbaines de bus]]
 * [[Transparence budget : crise Ebola]]
+* [[Education au mali : où investir ?]]
 
 [Données classées par pays](https://github.com/etalab/HackFrancophonie/wiki/Liste-des-pays)
 * [[Bénin]]
