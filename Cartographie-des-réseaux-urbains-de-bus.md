@@ -47,6 +47,22 @@ On a le code source de la plateforme de Managua mis à disposition par le dével
 
 ![](http://i.imgur.com/BMs5dxH.jpg)
 
+## Restitution de la journée #HackFrancophonie
+
+1. Identification des données OSM utilisables
+2. Extraction des fichiers GeoJSON via Overpass Turbo
+3. Visualisation avec Leaflet (librairie JavaScript)
+4. Mise en forme graphique
+5. Eh voilà !
+[julienjego.github.io/hackfrancophonie]( http://julienjego.github.io/hackfrancophonie/)
+
+![](http://i.imgur.com/cphlo0j.jpg)
+
+* Une initiative existante pour Managua mais code source difficile à porter
+* Un modèle alternatif relativement simple et rapide à mettre en place
+* Une cartographie existante mais des données parfois insuffisantes
+* Une opportunité de mettre les communautés OSM à contribution pour cartographier les données manquantes
+* Une très bonne base sur laquelle aller plus loin !
 
 ***
 
