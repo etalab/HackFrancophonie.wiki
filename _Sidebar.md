@@ -14,6 +14,7 @@ Ateliers
 * [[Transparence budget : crise Ebola]]
 * [[Education au mali : où investir ?]]
 * [[Prévention des crises agricoles]]
+* [[Les comptes rendu du conseil des ministres au Burkina Faso]]
 
 [Données classées par pays](https://github.com/etalab/HackFrancophonie/wiki/Liste-des-pays)
 * [[Bénin]]
