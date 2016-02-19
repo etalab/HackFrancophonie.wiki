@@ -50,7 +50,7 @@ On a le code source de la plateforme de Managua mis à disposition par le dével
 ## Restitution de la journée #HackFrancophonie
 
 1. Identification des données OSM utilisables
-2. Extraction des [fichiers GeoJSON](http://osm13.openstreetmap.fr/~cquest/hackfrancophonie/) via Overpass Turbo
+2. Extraction des [fichiers GeoJSON](http://osm13.openstreetmap.fr/~cquest/hackfrancophonie/) à l'aide d'[Overpass Turbo](http://overpass-turbo.eu/s/evc)
 3. Visualisation avec Leaflet (librairie JavaScript)
 4. Mise en forme graphique
 5. Eh voilà !
