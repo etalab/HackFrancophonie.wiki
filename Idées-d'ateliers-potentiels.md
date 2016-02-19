@@ -6,4 +6,6 @@ Hack Francophonie est un événement ouvert aux porteurs de projets. Editez dire
 * Ce que WikiData dit des pays francophones 
 * [[Haiti: Conditions de Vie des Ménages Après Séisme]]
 * [[Transparence budget : crise Ebola]]
+* [[Education au mali : où investir ?]]
+* [[Prévention des crises agricoles]]
 
