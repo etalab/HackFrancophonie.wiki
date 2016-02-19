@@ -1,3 +1,5 @@
+# Comment les données ouvertes sur l'eau peuvent pérenniser la filière coton tout en garantissant une développement durable ? 
+
 ## Description
 
 Au Burkina Faso, plus d'un quart de la population vit de la production de “l’or blanc”: le coton. La filière joue un rôle social et économique très important pour le pays, or, les revenus des producteurs restent modestes.
