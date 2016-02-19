@@ -15,6 +15,7 @@ Ateliers
 * [[Education au mali : où investir ?]]
 * [[Prévention des crises agricoles]]
 * [[Les comptes rendu du conseil des ministres au Burkina Faso]]
+* [[Où t'es data, où t'es ?]]
 
 [Données classées par pays](https://github.com/etalab/HackFrancophonie/wiki/Liste-des-pays)
 * [[Bénin]]
