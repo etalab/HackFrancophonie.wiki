@@ -68,13 +68,13 @@ On a le code source de la plateforme de Managua mis à disposition par le dével
 
 ***
 
-L'équipe de choc
+## L'équipe de choc
 
-Rajnish Hawabhay, [mtci.govmu.org](Ministère de la technologie, de l'information et de la communication de la République de Maurice)
-Julien Jego, [Etalab](http://etalab.gouv.fr/)
-Davy Kiala, [Hubtalents](http://www.hubtalents.fr/) / [Startupfrancophonie](http://startupfrancophonie.org/)
-Christian Quest, [Etalab](http://etalab.gouv.fr/)
-Johan Richer, [CartONG](http://cartong.org/)
+* **Rajnish Hawabhay**, [mtci.govmu.org](Ministère de la technologie, de l'information et de la communication de la République de Maurice)
+* **Julien Jego**, [Etalab](http://etalab.gouv.fr/)
+* **Davy Kiala**, [Hubtalents](http://www.hubtalents.fr/) / [Startupfrancophonie](http://startupfrancophonie.org/)
+* **Christian Quest**, [Etalab](http://etalab.gouv.fr/)
+* **Johan Richer**, [CartONG](http://cartong.org/)
 
 
-Contact : [e-mail](mailto:johan.richer@gmail.com) | Skype : johan.richer
+Contactez-nous pour contribuer au projet ! [e-mail](mailto:johan.richer@gmail.com) | Skype : johan.richer
