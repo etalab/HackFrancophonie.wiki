@@ -24,7 +24,7 @@ A Ouagadougou au Burkina Faso, [la communauté OpenStreetMap a cartographié col
 
 A Managua au Nicaragua, ils ont conçu un site internet pour afficher un plan interactif des 45 lignes de bus du réseau avec le soutien de la branche humanitaire d’OpenStreetMap, la Humanitarian OpenStreetMap Team.
 
-[![](http://i.imgur.com/mSCpS1U.jpg)](http://rutas.mapanica.net/)
+[![](http://i.imgur.com/EVOBd5U.jpg)](http://rutas.mapanica.net/)
 
 ## Plan papier
 
