@@ -1,7 +1,6 @@
 Ebola a montré que les systèmes de santé sont très faibles.
 
 Contexte: L’épidémie de virus Ebola, qui a débuté en 2013 en Afrique de l’Ouest, est la plus importante et la plus complexe des flambées épidémiques jamais observées pour cette maladie. L’étendue et l’intensité de la transmission ont eu des conséquences désastreuses pour les familles et les communautés, elles ont compromis le fonctionnement des services publics et sanitaires essentiels, fragilisé l’économie et isolé les populations touchées. L’épidémie a également mis à rude épreuve les capacités nationales et internationales de riposte, y compris les structures dont dispose l’OMS pour faire face aux flambées épidémiques et aux situations d’urgence. La gravité des conséquences sanitaires, sociales et économiques de l’épidémie d’Ebola restente d’actualités. Étant donné l’imprévisibilité des flambées épidémiques et des autres crises sanitaires, et compte tenu des mutations écologiques toujours plus profondes qui risquent de les déclencher, il est essentiel d’améliorer l’action de des parties prenantes face à de tels événements. Les systèmes et les mesures en place doivent permettre de gérer une complexité extrême, en particulier lorsque les épidémies frappent des États fragiles aux institutions faibles, surtout en terme de disponibilité de ressources financières suffisantes et pérennes pour les systèmes de santé. 
-�
 
 Objectif : regarder les ressources reçu au moment de la crise Ebola.
 
