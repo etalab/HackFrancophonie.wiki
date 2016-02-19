@@ -17,6 +17,7 @@ Ateliers
 * [[Les comptes rendu du conseil des ministres au Burkina Faso]]
 * [[Où t'es data, où t'es ?]]
 * [[urbacongo]]
+* [[Suivi budgetaire et péages au Mali]]
 
 [Données classées par pays](https://github.com/etalab/HackFrancophonie/wiki/Liste-des-pays)
 * [[Bénin]]
