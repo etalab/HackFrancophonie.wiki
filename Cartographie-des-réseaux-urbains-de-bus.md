@@ -20,7 +20,7 @@ En revanche [les données disponibles sur OSM](http://www.openstreetmap.org/#map
 
 A Ouagadougou au Burkina Faso, [la communauté OpenStreetMap a cartographié collaborativement toutes les lignes de bus de la ville](https://wiki.openstreetmap.org/wiki/FR:WikiProject_Burkina_Faso#Projets_en_cours_et_r.C3.A9alis.C3.A9s).
 
-[![](http://i.imgur.com/hCrYQyc.jpg)](http://umap.openstreetmap.fr/fr/map/reseau-de-bus-sotraco-ouagadougou-burkina-faso_58808
+[![](http://i.imgur.com/hCrYQyc.jpg)](http://umap.openstreetmap.fr/fr/map/reseau-de-bus-sotraco-ouagadougou-burkina-faso_58808)
 
 A Managua au Nicaragua, ils ont conçu un site internet pour afficher un plan interactif des 45 lignes de bus du réseau avec le soutien de la branche humanitaire d’OpenStreetMap, la Humanitarian OpenStreetMap Team.
 
