@@ -18,8 +18,8 @@ Ateliers
 * [[Où t'es data, où t'es ?]]
 * [[urbacongo]]
 * [[Suivi budgetaire et péages au Mali]]
-* [[Democratie 3.0]]
-* Un projet que j'ai raté...Pardon
+* [[Democratie 2.0 au Sénégal]]
+* [[Data Village]]
 * [[OpenStreetMap]]
 
 
