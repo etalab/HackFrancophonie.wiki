@@ -50,7 +50,7 @@ On a le code source de la plateforme de Managua mis à disposition par le dével
 ## Restitution de la journée #HackFrancophonie
 
 1. Identification des données OSM utilisables
-2. Extraction des fichiers GeoJSON via Overpass Turbo
+2. Extraction des [fichiers GeoJSON](http://osm13.openstreetmap.fr/~cquest/hackfrancophonie/) via Overpass Turbo
 3. Visualisation avec Leaflet (librairie JavaScript)
 4. Mise en forme graphique
 5. Eh voilà !
@@ -58,12 +58,23 @@ On a le code source de la plateforme de Managua mis à disposition par le dével
 
 ![](http://i.imgur.com/cphlo0j.jpg)
 
+## Bilan
+
 * Une initiative existante pour Managua mais code source difficile à porter
 * Un modèle alternatif relativement simple et rapide à mettre en place
 * Une cartographie existante mais des données parfois insuffisantes
 * Une opportunité de mettre les communautés OSM à contribution pour cartographier les données manquantes
-* Une très bonne base sur laquelle aller plus loin !
+* Une très bonne base sur laquelle construire et aller plus loin !
 
 ***
+
+L'équipe de choc
+
+Rajnish Hawabhay, [mtci.govmu.org](Ministère de la technologie, de l'information et de la communication de la République de Maurice)
+Julien Jego, [Etalab](http://etalab.gouv.fr/)
+Davy Kiala, [Hubtalents](http://www.hubtalents.fr/) / [Startupfrancophonie](http://startupfrancophonie.org/)
+Christian Quest, [Etalab](http://etalab.gouv.fr/)
+Johan Richer, [CartONG](http://cartong.org/)
+
 
 Contact : [e-mail](mailto:johan.richer@gmail.com) | Skype : johan.richer
