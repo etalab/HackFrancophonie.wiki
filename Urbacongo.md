@@ -15,3 +15,4 @@
 | Variables | Position géographique, emprise, historique, usage, propriété, état de l'ouvrage |
 | Réutilisation | évaluation des besoins, entretien du patrimoine, planification urbaine |
 | Thème | [[Cartographie]] | [[Urbanisme]] |
+|
