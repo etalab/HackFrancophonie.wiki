@@ -19,6 +19,8 @@ Ateliers
 * [[urbacongo]]
 * [[Suivi budgetaire et péages au Mali]]
 * [[Democratie 3.0]]
+* Un projet que j'ai raté...Pardon
+* [[OpenStreetMap]]
 
 
 [Données classées par pays](https://github.com/etalab/HackFrancophonie/wiki/Liste-des-pays)
