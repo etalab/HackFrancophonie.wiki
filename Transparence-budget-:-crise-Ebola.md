@@ -14,3 +14,7 @@ Sources de données:
 
 [Données financières sur riposte ebola nations unies](http://ebolaresponse.un.org/publications)
 
+[Partenaires intervenant dans gestion crise EBOLA](http://www.clustersantemali.net/index.php?option=com_directorix&view=entriessearch&Itemid=30)
+
+[Données sur les cas EBOLA](http://www.cdc.gov/vhf/ebola/outbreaks/2014-west-africa/previous-case-counts.html)
+
