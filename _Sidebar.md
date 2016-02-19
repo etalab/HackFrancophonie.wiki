@@ -18,6 +18,8 @@ Ateliers
 * [[Où t'es data, où t'es ?]]
 * [[urbacongo]]
 * [[Suivi budgetaire et péages au Mali]]
+* [[Democratie 3.0]]
+
 
 [Données classées par pays](https://github.com/etalab/HackFrancophonie/wiki/Liste-des-pays)
 * [[Bénin]]
