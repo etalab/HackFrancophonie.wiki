@@ -70,7 +70,7 @@ On a le code source de la plateforme de Managua mis à disposition par le dével
 
 ## L'équipe de choc
 
-* **Rajnish Hawabhay**, [mtci.govmu.org](Ministère de la technologie, de l'information et de la communication de la République de Maurice)
+* **Rajnish Hawabhay**, [Ministère de la technologie, de l'information et de la communication de la République de Maurice](mtci.govmu.org)
 * **Julien Jego**, [Etalab](http://etalab.gouv.fr/)
 * **Davy Kiala**, [Hubtalents](http://www.hubtalents.fr/) / [Startupfrancophonie](http://startupfrancophonie.org/)
 * **Christian Quest**, [Etalab](http://etalab.gouv.fr/)
