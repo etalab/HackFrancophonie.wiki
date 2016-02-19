@@ -1,0 +1,46 @@
+Contact : [e-mail](mailto:johan.richer@gmail.com) | Skype : johan.richer
+
+***
+
+## Description
+L'idée de départ est inspirée par ce qui a été fait par [la cartographie des lignes de bus de Ouagadougou](https://wiki.openstreetmap.org/wiki/FR:WikiProject_Burkina_Faso#Projets_en_cours_et_r.C3.A9alis.C3.A9s) réalisée par la communauté OpenStreetMap avec le soutien de l'Espace OpenStreetMap francophone ainsi que sur un projet existant de [plan interactif du réseau des lignes de bus à Managua (Nicaragua)](http://rutas.mapanica.net/) réalisé par [HOT](www.hotosm.org) avec [la communauté OpenStreetMap](https://www.facebook.com/mapanica). [Le code source](https://github.com/xamanu/mapanica-rutas) est distribué sous licence libre.
+
+**Le but est de reproduire une telle plateforme pour une ou plusieurs villes francophones d'Afrique.**
+
+## L'exemple d'Antananarivo (Madagascar)
+
+![](https://c2.staticflickr.com/6/5619/21275689052_2e71e97332_h.jpg)
+
+Antananarivo, capitale de Madagascar, possède un système de transports en commun similaire à celui de Managua. Le bus appelé *taxi be* (qui veut dire "gros taxi") est le moyen de transport par excellence. Tana est une grande ville de 2 millions d'habitants et pourtant les plans des transports sont introuvables. A bord des taxi be, on ne trouve que des informations sur la ligne, mais jamais le plan global. Lignes et arrêts sont bien définis mais [le fonctionnement est relativement informel](http://www.citylab.com/commute/2014/02/what-informal-transit-looks-when-you-actually-map-it/8283/). Les usagés ne connaissent qu’une partie du réseau, leur trajet habituel, leurs quartiers. Ce qui peut poser problème pour se déplacer, pour s’orienter facilement.
+En revanche [les données disponibles sur OSM](http://www.openstreetmap.org/#map=15/-18.9044/47.5229&layers=T) sont assez fournies et ne demanderaient pas un effort énorme d'exhaustivité. Même à Madagascar, pays parmi les plus pauvres au monde, les smartphones sont de plus en plus répandus et utilisés comme GPS. Une [communauté OSM](https://www.facebook.com/OpenStreetMap.Madagascar/) y est par ailleurs en plein essor.
+
+![](https://c2.staticflickr.com/6/5656/21234065725_c52b107857_h.jpg)
+
+## Initiatives existantes
+
+La solution à ce problème c'est l'information géographique libre pour tous : OpenStreetMap.
+A Ouagadougou au Burkina Faso, [la communauté OpenStreetMap a cartographié collaborativement toutes les lignes de bus de la ville](https://wiki.openstreetmap.org/wiki/FR:WikiProject_Burkina_Faso#Projets_en_cours_et_r.C3.A9alis.C3.A9s).
+
+![](http://i.imgur.com/hCrYQyc.jpg)
+
+A Managua au Nicaragua, ils ont conçu un site internet pour afficher un plan interactif des 45 lignes de bus du réseau avec le soutien de la branche humanitaire d’OpenStreetMap, la Humanitarian OpenStreetMap Team.
+
+![](http://i.imgur.com/mSCpS1U.jpg)
+
+## Plan papier
+
+Au-delà de la plateforme en ligne, dont l'utilité serait multiple, le plan papier reste sans nul doute le moyen le plus simple et abordable pour démocratiser l'information et la mettre entre toutes les mains de la population et des usagés de ces bus.
+L'initiative de MapaNica pour Managua est parvenue à [lever les fonds nécessaires](http://support.mapanica.net/index.html) à la publication d'[un plan papier](http://rutas.mapanica.net/mapa/) qui a été [distribué avec succès](http://blog.mapanica.net/la-primera-entrega-de-mapas-fotos/). Voilà un exemple à suivre !
+
+![La distribution du plan (Managua)](http://blog.mapanica.net/wp-content/uploads/2016/02/IMG_4782.jpg)
+
+![La découverte du plan (Managua)](http://blog.mapanica.net/wp-content/uploads/2016/02/IMG_4732.jpg)
+
+![La découverte du plan (Managua)](http://blog.mapanica.net/wp-content/uploads/2016/02/IMG_4781.jpg)
+
+## Objectif
+
+L'objectif est d'arriver à un pilote fonctionnel d'application web mettant à disposition un plan interactif du réseau de transport urbain pour une capitale d'Afrique francophone.
+**Un tel projet aurait une réelle utilité dans de nombreuses villes autres qu'Antananarivo, mais ce sont les participants à cette journée qui auront à en décider.**
+L'idée étant bien évidemment d'impliquer autant que possible les acteurs publics présents pour éventuellement libérer des données transport sur OSM, essaimer ces initiatives et pérenniser le projet.
+Les pays représentés lors de la journée #Hackfrancophonie sont : Burkina Faso, Côte d’Ivoire, Haïti, Ile Maurice, Mali, Sénégal.
