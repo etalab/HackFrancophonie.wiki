@@ -43,3 +43,8 @@ L'objectif est d'arriver à un pilote fonctionnel d'application web mettant à d
 **Un tel projet aurait une réelle utilité dans de nombreuses villes autres qu'Antananarivo, mais ce sont les participants à cette journée qui auront à en décider.**
 L'idée étant bien évidemment d'impliquer autant que possible les acteurs publics présents pour éventuellement libérer des données transport sur OSM, essaimer ces initiatives et pérenniser le projet.
 Les pays représentés lors de la journée #Hackfrancophonie sont : Burkina Faso, Côte d’Ivoire, Haïti, Ile Maurice, Mali, Sénégal.
+
+C'est donc un projet simple et concret, qui s'inscrit dans la lignée d'initiatives existantes.
+On a le code source de la plateforme de Managua mis à disposition par le développeur, on a des données qui peuvent être libérées en plus de celles disponibles, et des communautés OpenStreetMap très motivées sur le terrain.
+
+**Toutes les conditions sont réunies pour développer ensemble une plateforme pratique et accessible pour produire, améliorer et publier une carte du réseau des bus pour les grandes villes de toute la francophonie !**
