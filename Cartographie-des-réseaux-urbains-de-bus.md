@@ -3,7 +3,7 @@ Contact : [e-mail](mailto:johan.richer@gmail.com) | Skype : johan.richer
 ***
 
 ## Description
-L'idée de départ est inspirée par ce qui a été fait par [la cartographie des lignes de bus de Ouagadougou](https://wiki.openstreetmap.org/wiki/FR:WikiProject_Burkina_Faso#Projets_en_cours_et_r.C3.A9alis.C3.A9s) réalisée par la communauté OpenStreetMap avec le soutien de l'Espace OpenStreetMap francophone ainsi que sur un projet existant de [plan interactif du réseau des lignes de bus à Managua (Nicaragua)](http://rutas.mapanica.net/) réalisé par [HOT](www.hotosm.org) avec [la communauté OpenStreetMap](https://www.facebook.com/mapanica). [Le code source](https://github.com/xamanu/mapanica-rutas) est distribué sous licence libre.
+L'idée de départ est inspirée par ce qui a été fait par [la cartographie des lignes de bus de Ouagadougou](https://wiki.openstreetmap.org/wiki/FR:WikiProject_Burkina_Faso#Projets_en_cours_et_r.C3.A9alis.C3.A9s) réalisée par la communauté OpenStreetMap avec le soutien de l'Espace OpenStreetMap francophone ainsi que par un projet abouti de [plan interactif du réseau des lignes de bus à Managua (Nicaragua)](http://rutas.mapanica.net/) réalisé par [HOT](www.hotosm.org) avec [la communauté OpenStreetMap](https://www.facebook.com/mapanica). [Le code source](https://github.com/xamanu/mapanica-rutas) est distribué sous licence libre.
 
 **Le but est de reproduire une telle plateforme pour une ou plusieurs villes francophones d'Afrique.**
 
