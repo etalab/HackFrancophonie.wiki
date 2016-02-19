@@ -13,6 +13,7 @@ Ateliers
 * [[Cartographie des lignes urbaines de bus]]
 * [[Transparence budget : crise Ebola]]
 * [[Education au mali : où investir ?]]
+* [[Prévention des crises agricoles]]
 
 [Données classées par pays](https://github.com/etalab/HackFrancophonie/wiki/Liste-des-pays)
 * [[Bénin]]
