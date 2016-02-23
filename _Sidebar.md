@@ -3,7 +3,8 @@
 ***
 
 [Liste organisations participantes] (https://github.com/etalab/HackFrancophonie/wiki/Liste-des-participants)
-* [[Format pour les restitutions]]
+
+[[Format pour les restitutions]]
 
 Ateliers
 * [[Idées d'ateliers potentiels]]
