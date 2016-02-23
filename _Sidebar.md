@@ -3,9 +3,9 @@
 ***
 
 [Liste organisations participantes] (https://github.com/etalab/HackFrancophonie/wiki/Liste-des-participants)
+* [[Format pour les restitutions]]
 
 Ateliers
-* [[Format pour les restitutions]]
 * [[Idées d'ateliers potentiels]]
 * [Filière coton](https://github.com/etalab/HackFrancophonie/wiki/Atelier-Fili%C3%A8re-Coton)
 * [Cartographie des écoles] (https://github.com/etalab/HackFrancophonie/wiki/Nos-%C3%89coles,-Nos-Donn%C3%A9es)
