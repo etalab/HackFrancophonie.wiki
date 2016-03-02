@@ -62,9 +62,10 @@ On a le code source de la plateforme de Managua mis à disposition par le dével
 
 ## Bilan
 
-* Une initiative existante pour Managua mais code source difficile à porter
-* Un modèle alternatif relativement simple et rapide à mettre en place
-* Une cartographie existante mais des données parfois insuffisantes
+* Constat : Une initiative existante pour Managua mais [code source](https://github.com/xamanu/mapanica-rutas) difficile à porter en l'état : documentation nécessaire
+* Choix : Un modèle alternatif relativement simple et rapide à mettre en place avec Leaflet
+* Contexte : Une cartographie existante mais des données parfois insuffisantes
+* Résultat : Une visualisation très utile du travail accompli et des manques à combler
 * Une opportunité de mettre les communautés OSM à contribution pour cartographier les données manquantes
 * Une très bonne base sur laquelle construire et aller plus loin !
 
