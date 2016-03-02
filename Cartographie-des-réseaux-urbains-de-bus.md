@@ -1,9 +1,9 @@
-## Description
-Le projet est une plateforme pour les plans des réseaux urbains de bus dans les villes de la francophonie qui en sont pour l'instant dépourvus : un plan interactif en ligne, simple, intuitif, basé sur [OpenStreetMap](https://www.openstreetmap.org/) et donc ayant une logique communautaire et collaborative dès le départ. Ce plan en ligne aurait pour point d'achèvement la publication d'un plan papier à mettre entre toutes les mains.
+## Description du projet
+Il s'agit d'une plateforme pour les plans des réseaux urbains de bus dans les villes qui en sont pour l'instant dépourvus : un plan interactif en ligne, simple, intuitif, basé sur [OpenStreetMap](https://www.openstreetmap.org/) et donc ayant une logique communautaire et collaborative à tous les niveaux. Ce plan en ligne aurait pour point d'achèvement la publication d'un plan papier à mettre entre toutes les mains.
 
 L'idée de départ s'inspire de [la cartographie des lignes de bus de Ouagadougou](https://wiki.openstreetmap.org/wiki/FR:WikiProject_Burkina_Faso#Projets_en_cours_et_r.C3.A9alis.C3.A9s) réalisée par la communauté OpenStreetMap du Burkina Faso avec le soutien de l'Espace OpenStreetMap francophone ainsi que du projet abouti de [plan interactif du réseau des lignes de bus à Managua (Nicaragua)](http://rutas.mapanica.net/) réalisé par [HOT](https://www.hotosm.org) avec [la communauté OpenStreetMap Nicaragua](https://www.facebook.com/mapanica). [Le code source](https://github.com/xamanu/mapanica-rutas) est distribué sous licence libre.
 
-**Le but est de reproduire une telle plateforme pour une ou plusieurs villes francophones d'Afrique.**
+**Le but est de reproduire une telle plateforme pour d'autres villes, et en particulier dans le monde francophone.**
 
 ## L'exemple d'Antananarivo (Madagascar)
 
