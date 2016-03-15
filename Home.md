@@ -13,4 +13,4 @@ Nous recherchons en priorité des données ouvertes concernant les pays suivants
 
 Pour les restitutions du HackFrancophonie, utilisez les présentations types disponibles sur [[Format pour les restitutions]]
 
-Le compte rendu des présentations du hackathon est disponible [ici](https://www.etalab.gouv.fr/hackfrancophonie-jour-2-open-data-camp-autour-des-donnees-ouvertes-dans-la-francophonie)
+Le compte rendu des présentations du hackathon est disponible [ici](https://www.etalab.gouv.fr/hackfrancophonie-jour-2-open-data-camp-autour-des-donnees-ouvertes-dans-la-francophonie). 
