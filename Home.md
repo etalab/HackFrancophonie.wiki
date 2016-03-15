@@ -12,3 +12,5 @@ Voici le guide pour ajouter une page :
 Nous recherchons en priorité des données ouvertes concernant les pays suivants : [[Bénin]], [[Burkina Faso]], [[Côte d'Ivoire]], [[Haïti]], [[Ile Maurice]], [[Mali]], [[Sénégal]] car des membres des gouvernements et de la société civile de ces pays participeront à #HackFrancophonie. 
 
 Pour les restitutions du HackFrancophonie, utilisez les présentations types disponibles sur [[Format pour les restitutions]]
+
+Le compte rendu des présentations du hackathon est disponible [ici](https://www.etalab.gouv.fr/hackfrancophonie-jour-2-open-data-camp-autour-des-donnees-ouvertes-dans-la-francophonie)
